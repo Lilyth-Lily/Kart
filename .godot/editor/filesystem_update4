@@ -1,5 +1,3 @@
-res://Scenes/UI/TitleScreen/SCN_Title_Screen.tscn
-res://Scenes/UI/MainMenu/SCN_Main_Menu.tscn
-res://Scenes/UI/MainMenu/SC_Main_Menu.gd
-res://Scripts/Managers/SC_scene_Manager.gd
+res://Scenes/UI/PauseMenu/PF_Pause_Menu.tscn
+res://Scenes/UI/PauseMenu/SC_Pause_Menu.gd
 res://Scripts/Managers/SC_Pause_Manager.gd

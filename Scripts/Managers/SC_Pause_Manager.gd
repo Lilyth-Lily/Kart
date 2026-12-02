@@ -10,11 +10,22 @@ signal pause_changed(is_paused: bool)
 
 
 # ============================================================
+# RESOURCES
+# ============================================================
+
+const PAUSE_MENU_SCENE: PackedScene = preload(
+	"res://Scenes/UI/PauseMenu/PF_Pause_Menu.tscn"
+)
+
+
+# ============================================================
 # RUNTIME
 # ============================================================
 
 var previous_mouse_mode: Input.MouseMode = \
 	Input.MOUSE_MODE_VISIBLE
+
+var pause_menu: CanvasLayer = null
 
 
 # ============================================================
@@ -26,6 +37,15 @@ func _ready() -> void:
 	process_mode = Node.PROCESS_MODE_ALWAYS
 
 	get_tree().scene_changed.connect(_on_scene_changed)
+
+	create_pause_menu()
+
+
+func create_pause_menu() -> void:
+
+	pause_menu = PAUSE_MENU_SCENE.instantiate() as CanvasLayer
+
+	add_child(pause_menu)
 
 
 # ============================================================
@@ -115,10 +135,16 @@ func resume_game() -> void:
 
 func return_to_garage() -> void:
 
+	if SceneManager.is_transitioning:
+		return
+
 	SceneManager.go_to_garage()
 
 
 func return_to_main_menu() -> void:
+
+	if SceneManager.is_transitioning:
+		return
 
 	SceneManager.go_to_main_menu()
 

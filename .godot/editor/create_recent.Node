@@ -4,11 +4,11 @@ Label
 VBoxContainer
 CenterContainer
 ColorRect
+CanvasLayer
 VideoStreamPlayer
 DirectionalLight3D
 StaticBody3D
 MeshInstance3D
 HBoxContainer
-CanvasLayer
 Camera3D
 Node3D
