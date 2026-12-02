@@ -1,0 +1,11 @@
+[gd_resource type="Resource" script_class="ChassisData" format=3 uid="uid://besy0jv0x11yt"]
+
+[ext_resource type="Script" uid="uid://82kc1f17ev2x" path="res://Vehicles/Chassis/SC_Chassis_Data.gd" id="1_ivi1s"]
+[ext_resource type="PackedScene" uid="uid://dedh3f357gv0o" path="res://Scripts/Data/Chassis/Catalog/ChassisB/PF_KartChassis_b.tscn" id="1_vkpwx"]
+
+[resource]
+script = ExtResource("1_ivi1s")
+chassis_id = &"kart_chassis_B"
+display_name = "Kart Chassis B"
+chassis_scene = ExtResource("1_vkpwx")
+metadata/_custom_type_script = "uid://82kc1f17ev2x"

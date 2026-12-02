@@ -3,8 +3,9 @@
 [ext_resource type="Script" uid="uid://82kc1f17ev2x" path="res://Vehicles/Chassis/SC_Chassis_Data.gd" id="1_nkfsb"]
 [ext_resource type="Script" uid="uid://dx1j41nqpvyas" path="res://Vehicles/Chassis/SC_Chassis_Catalog.gd" id="2_eglo0"]
 [ext_resource type="Resource" uid="uid://d0diysurgg3u1" path="res://Scripts/Data/Chassis/Catalog/ChassisA/DT_KartChassis_A.tres" id="2_xxrp2"]
+[ext_resource type="Resource" uid="uid://besy0jv0x11yt" path="res://Scripts/Data/Chassis/Catalog/ChassisB/DT_KartChassis_B.tres" id="3_vv1rs"]
 
 [resource]
 script = ExtResource("2_eglo0")
-chassis = Array[ExtResource("1_nkfsb")]([ExtResource("2_xxrp2")])
+chassis = Array[ExtResource("1_nkfsb")]([ExtResource("2_xxrp2"), ExtResource("3_vv1rs")])
 metadata/_custom_type_script = "uid://dx1j41nqpvyas"

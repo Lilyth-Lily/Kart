@@ -3,8 +3,9 @@
 [ext_resource type="Script" uid="uid://dxchi8w4hd72b" path="res://Vehicles/Wheels/SC_Wheel_data.gd" id="1_061td"]
 [ext_resource type="Script" uid="uid://bfbkh1qy5emi2" path="res://Vehicles/Wheels/SC_Wheel_Catalog.gd" id="1_japxv"]
 [ext_resource type="Resource" uid="uid://2638t1ryxlu3" path="res://Scripts/Data/Wheels/Catalog/WheelSet_A/DT_WheelSetData_A.tres" id="3_cu87j"]
+[ext_resource type="Resource" uid="uid://7b8d6khsgb3b" path="res://Scripts/Data/Wheels/Catalog/WheelSet_B/Dt_WheelSetData_B.tres" id="4_11hpt"]
 
 [resource]
 script = ExtResource("1_japxv")
-wheels = Array[ExtResource("1_061td")]([ExtResource("3_cu87j")])
+wheels = Array[ExtResource("1_061td")]([ExtResource("3_cu87j"), ExtResource("4_11hpt")])
 metadata/_custom_type_script = "uid://bfbkh1qy5emi2"

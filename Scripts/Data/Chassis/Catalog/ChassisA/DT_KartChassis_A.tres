@@ -8,4 +8,7 @@ script = ExtResource("2_x30bb")
 chassis_id = &"kart_chassis_a"
 display_name = "Kart Chassis A"
 chassis_scene = ExtResource("1_xicmk")
+mass = 0.8
+stability = 1.2
+momentum_retention = 0.8
 metadata/_custom_type_script = "uid://82kc1f17ev2x"

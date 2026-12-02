@@ -530,6 +530,8 @@ func move_wheel_to_mount(
 	# DETACH FROM WHEEL SET
 	# --------------------------------------------------------
 
+	wheel.owner = null
+
 	wheel_set.remove_child(
 		wheel
 	)

@@ -1,80 +1,82 @@
 78098b89c88a74ebe8c20117b8754620
-::res://::1796217124
-icon.svg::CompressedTexture2D::6600670022204320083::1790377837::1790377846::1::::<><><>0<>0<>30b6cbff04c3ae81edcdb17d7c63ce49<>res://.godot/imported/icon.svg-218a8f2b3041327d8a5756f3a245f83b.ctex::
-PF_kart_concept_2.tscn::PackedScene::4041738687321425758::1790523476::0::1::::<><><>0<>0<><>::uid://dn0h6gooph1jb::::res://Assets/Models/Kart_concept 2.glb
-PF_VehiculeRoot.tscn::PackedScene::9187734307207777572::1790547985::0::1::::<><><>0<>0<><>::uid://c0uigp7qe47w6::::res://Vehicles/Core/SC_Vehicle_Assembler.gd<>uid://d4ae7dt5fhpop::::res://Scripts/Data/Chassis/Catalog/DT_ChassisCatalog.tres<>uid://btwim27aqtdih::::res://Scripts/Data/Wheels/Catalog/DT_WheelCatalog.tres
-::res://Assets/::1790538383
+::res://::1796247447
+icon.svg::CompressedTexture2D::6600670022204320083::1796218561::1796218561::1::::<><><>0<>0<>30b6cbff04c3ae81edcdb17d7c63ce49<>res://.godot/imported/icon.svg-218a8f2b3041327d8a5756f3a245f83b.ctex::
+PF_kart_concept_2.tscn::PackedScene::4041738687321425758::1796218561::0::1::::<><><>0<>0<><>::uid://dn0h6gooph1jb::::res://Assets/Models/Kart_concept 2.glb
+PF_VehiculeRoot.tscn::PackedScene::9187734307207777572::1796218561::0::1::::<><><>0<>0<><>::uid://c0uigp7qe47w6::::res://Vehicles/Core/SC_Vehicle_Assembler.gd<>uid://d4ae7dt5fhpop::::res://Scripts/Data/Chassis/Catalog/DT_ChassisCatalog.tres<>uid://btwim27aqtdih::::res://Scripts/Data/Wheels/Catalog/DT_WheelCatalog.tres
+README.md::TextFile::-1::1796217106::0::1::::<><><>0<>0<><>::
+::res://Assets/::1796218561
 ::res://Assets/Audio/::1790377955
 ::res://Assets/Chassis/::1790544337
 ::res://Assets/Materials/::1790377941
-::res://Assets/Models/::1790523393
-Kart_concept 1.glb::PackedScene::7604089334301922006::1790382337::1790382361::1::::<><><>0<>0<>5eef223bccac8e4fba0f2f26af0f33e6<>res://.godot/imported/Kart_concept 1.glb-704e10b4b3f755d7734fb610b4adf5a1.scn::
-Kart_concept 2.glb::PackedScene::8123807178209444739::1790523392::1790523393::1::::<><><>0<>0<>b47d201f198b960694d03cc90a4747ee<>res://.godot/imported/Kart_concept 2.glb-411609c7be3bc5be70fc57d3542ba7f3.scn::
-Track 1 Concept.glb::PackedScene::9206651709709331872::1790407978::1790407997::1::::<><><>0<>0<>8a78fd0cbb81e78e65368729a21381bd<>res://.godot/imported/Track 1 Concept.glb-21adf3a4da14f368fc25258ef72c1cc2.scn::
-Track 2Concept.glb::PackedScene::1178145219573932029::1790412300::1790412304::1::::<><><>0<>0<>ba965206d1b6074d9c66cf7d498db767<>res://.godot/imported/Track 2Concept.glb-fce2f2f927208a5480a85952c5cd52b5.scn::
-Track ConceptViaMapsA.glb::PackedScene::1124271529088582987::1790424954::1790424955::1::::<><><>0<>0<>90ae7e47acbdc3fdee34e686a7e68372<>res://.godot/imported/Track ConceptViaMapsA.glb-5ab7245bf4f9e2dc6eee4c30d77c1da2.scn::
-track_2_concept.tscn::PackedScene::4885598670032649988::1790412489::0::1::::<><><>0<>0<><>::
-track_concept.tscn::PackedScene::2717726204173776568::1790408835::0::1::::<><><>0<>0<><>::
-::res://Assets/Textures/::1790425046
-node_3d.tscn::PackedScene::5723019159492195684::1790425044::0::1::::<><><>0<>0<><>::uid://qaut8r584juh::::res://Assets/Models/Track ConceptViaMapsA.glb
-track_concept_via_maps_a.tscn::PackedScene::683613582162369573::1790425046::0::1::::<><><>0<>0<><>::uid://qaut8r584juh::::res://Assets/Models/Track ConceptViaMapsA.glb
+::res://Assets/Models/::1796218561
+Kart_concept 1.glb::PackedScene::7604089334301922006::1796218561::1796218561::1::::<><><>0<>0<>5eef223bccac8e4fba0f2f26af0f33e6<>res://.godot/imported/Kart_concept 1.glb-704e10b4b3f755d7734fb610b4adf5a1.scn::
+Kart_concept 2.glb::PackedScene::8123807178209444739::1796218561::1796218561::1::::<><><>0<>0<>b47d201f198b960694d03cc90a4747ee<>res://.godot/imported/Kart_concept 2.glb-411609c7be3bc5be70fc57d3542ba7f3.scn::
+Track 1 Concept.glb::PackedScene::9206651709709331872::1796218561::1796218561::1::::<><><>0<>0<>8a78fd0cbb81e78e65368729a21381bd<>res://.godot/imported/Track 1 Concept.glb-21adf3a4da14f368fc25258ef72c1cc2.scn::
+Track 2Concept.glb::PackedScene::1178145219573932029::1796218561::1796218561::1::::<><><>0<>0<>ba965206d1b6074d9c66cf7d498db767<>res://.godot/imported/Track 2Concept.glb-fce2f2f927208a5480a85952c5cd52b5.scn::
+Track ConceptViaMapsA.glb::PackedScene::1124271529088582987::1796218561::1796218561::1::::<><><>0<>0<>90ae7e47acbdc3fdee34e686a7e68372<>res://.godot/imported/Track ConceptViaMapsA.glb-5ab7245bf4f9e2dc6eee4c30d77c1da2.scn::
+track_2_concept.tscn::PackedScene::4885598670032649988::1796218561::0::1::::<><><>0<>0<><>::
+track_concept.tscn::PackedScene::2717726204173776568::1796218561::0::1::::<><><>0<>0<><>::
+::res://Assets/Textures/::1796218561
+node_3d.tscn::PackedScene::5723019159492195684::1796218561::0::1::::<><><>0<>0<><>::uid://qaut8r584juh::::res://Assets/Models/Track ConceptViaMapsA.glb
+track_concept_via_maps_a.tscn::PackedScene::683613582162369573::1796218561::0::1::::<><><>0<>0<><>::uid://qaut8r584juh::::res://Assets/Models/Track ConceptViaMapsA.glb
 ::res://Assets/VFX/::1790377961
-::res://Data/::1790378232
+::res://Data/::1796217530
 ::res://Data/Chassis/::1790378212
 ::res://Data/Engines/::1790378218
 ::res://Data/Tuning/::1790378232
 ::res://Data/Wheels/::1790378224
-::res://Kart/::1796217106
-README.md::TextFile::-1::1796217106::0::1::::<><><>0<>0<><>::
-::res://Scenes/::1790378198
+::res://Scenes/::1796218561
 ::res://Scenes/Characters/::1790378185
 ::res://Scenes/Kart/::1790377977
-::res://Scenes/Test/::1790549679
-PF_Kart.tscn::PackedScene::487382288925882659::1790547541::0::1::::<><><>0<>0<><>::uid://drlt0owpn6mr5::::res://Scripts/Kart/SC_kart_Controller.gd<>uid://b5f6b3klglw4b::::res://Scenes/Test/SC_Kart_Visuals.gd<>uid://cg3coea5e03fu::::res://Scripts/Camera/SC_Kart_Camera.gd
-SCN_garage_test.tscn::PackedScene::3117770835007449387::1790549679::0::1::::<><><>0<>0<><>::uid://ocwshhod6lbr::::res://Scenes/Test/SC_Garage.gd<>uid://d35uv22gbifb5::::res://PF_VehiculeRoot.tscn<>uid://d4ae7dt5fhpop::::res://Scripts/Data/Chassis/Catalog/DT_ChassisCatalog.tres<>uid://btwim27aqtdih::::res://Scripts/Data/Wheels/Catalog/DT_WheelCatalog.tres<>uid://432qvs8tcl2r::::res://Scenes/Test/SC_Vehicle_Preview.gd
-SCN_Kart_Test.tscn::PackedScene::5932556979285967546::1790547968::0::1::::<><><>0<>0<><>::uid://g7dd6bsp6bjf::::res://Scenes/Test/PF_Kart.tscn<>uid://dbcjlbrsyd7vy::::res://Scripts/Race/SC_Race_Manager.gd<>uid://dh8e63igl0foe::::res://Scripts/Race/SC_Race_Checkpoint.gd<>uid://b6m35grnks6lo::::res://Scenes/Test/SC_Race_Hud.gd
-SC_Camera_Rig.gd::GDScript::1025573475286907037::1790507823::0::1::::<>Node3D<><>0<>0<><>::
-SC_Garage.gd::GDScript::988140863690141319::1790546104::0::1::::<>Node3D<><>0<>0<><>::
-SC_Kart_Visuals.gd::GDScript::4504293380784151371::1790508667::0::1::::<>Node3D<><>0<>0<><>::
-SC_Race_Hud.gd::GDScript::4588801361141973648::1790526581::0::1::::<>CanvasLayer<><>0<>0<><>::
-SC_Vehicle_Preview.gd::GDScript::2094948106445469875::1790546822::0::1::::<>Node3D<><>0<>0<><>::
+::res://Scenes/Test/::1796245901
+PF_Kart.tscn::PackedScene::487382288925882659::1796245574::0::1::::<><><>0<>0<><>::uid://drlt0owpn6mr5::::res://Scripts/Kart/SC_kart_Controller.gd<>uid://b5f6b3klglw4b::::res://Scenes/Test/SC_Kart_Visuals.gd<>uid://cg3coea5e03fu::::res://Scripts/Camera/SC_Kart_Camera.gd
+SCN_garage_test.tscn::PackedScene::3117770835007449387::1796245901::0::1::::<><><>0<>0<><>::uid://ocwshhod6lbr::::res://Scenes/Test/SC_Garage.gd<>uid://d35uv22gbifb5::::res://PF_VehiculeRoot.tscn<>uid://d4ae7dt5fhpop::::res://Scripts/Data/Chassis/Catalog/DT_ChassisCatalog.tres<>uid://btwim27aqtdih::::res://Scripts/Data/Wheels/Catalog/DT_WheelCatalog.tres<>uid://432qvs8tcl2r::::res://Scenes/Test/SC_Vehicle_Preview.gd
+SCN_Kart_Test.tscn::PackedScene::5932556979285967546::1796219682::0::1::::<><><>0<>0<><>::uid://g7dd6bsp6bjf::::res://Scenes/Test/PF_Kart.tscn<>uid://dbcjlbrsyd7vy::::res://Scripts/Race/SC_Race_Manager.gd<>uid://dh8e63igl0foe::::res://Scripts/Race/SC_Race_Checkpoint.gd<>uid://b6m35grnks6lo::::res://Scenes/Test/SC_Race_Hud.gd
+SC_Camera_Rig.gd::GDScript::1025573475286907037::1796218561::0::1::::<>Node3D<><>0<>0<><>::
+SC_Garage.gd::GDScript::988140863690141319::1796245894::0::1::::<>Node3D<><>0<>0<><>::
+SC_Kart_Visuals.gd::GDScript::4504293380784151371::1796218561::0::1::::<>Node3D<><>0<>0<><>::
+SC_Race_Hud.gd::GDScript::4588801361141973648::1796218561::0::1::::<>CanvasLayer<><>0<>0<><>::
+SC_Vehicle_Preview.gd::GDScript::2094948106445469875::1796218561::0::1::::<>Node3D<><>0<>0<><>::
 ::res://Scenes/Tracks/::1790377988
 ::res://Scenes/UI/::1790378190
-::res://Scripts/::1790539978
-::res://Scripts/Camera/::1790547508
-SC_Kart_Camera.gd::GDScript::5251923652891095414::1790518378::0::1::::<>Node3D<><>0<>0<><>::
-::res://Scripts/Data/::1790544034
-::res://Scripts/Data/Chassis/::1790544529
-::res://Scripts/Data/Chassis/Catalog/::1790549473
-DT_ChassisCatalog.tres::Resource/ChassisCatalog::9195038718249636527::1790549473::0::1::::<><><>0<>0<><>::uid://82kc1f17ev2x::::res://Vehicles/Chassis/SC_Chassis_Data.gd<>uid://dx1j41nqpvyas::::res://Vehicles/Chassis/SC_Chassis_Catalog.gd<>uid://d0diysurgg3u1::::res://Scripts/Data/Chassis/Catalog/ChassisA/DT_KartChassis_A.tres
-::res://Scripts/Data/Chassis/Catalog/ChassisA/::1790547991
-DT_KartChassis_A.tres::Resource/ChassisData::8920705847385221346::1790547991::0::1::::<><><>0<>0<><>::uid://bpmoy08jbl0ls::::res://Scripts/Data/Chassis/Catalog/ChassisA/PF_KartChassis_a.tscn<>uid://82kc1f17ev2x::::res://Vehicles/Chassis/SC_Chassis_Data.gd
-PF_KartChassis_a.tscn::PackedScene::3464920132737768244::1790547888::0::1::::<><><>0<>0<><>::uid://bxgh3swtepnk::::res://Scripts/Kart/SC_Chassis_Info.gd<>uid://7c2m7gn384ul::::res://Scripts/Wheels/SC_Wheel_Mount.gd
-::res://Scripts/Data/Wheels/::1790544541
-::res://Scripts/Data/Wheels/Catalog/::1790549477
-DT_WheelCatalog.tres::Resource/WheelCatalog::3765933656460348987::1790549477::0::1::::<><><>0<>0<><>::uid://dxchi8w4hd72b::::res://Vehicles/Wheels/SC_Wheel_data.gd<>uid://bfbkh1qy5emi2::::res://Vehicles/Wheels/SC_Wheel_Catalog.gd<>uid://2638t1ryxlu3::::res://Scripts/Data/Wheels/Catalog/WheelSet_A/DT_WheelSetData_A.tres
-::res://Scripts/Data/Wheels/Catalog/WheelSet_A/::1790547995
-DT_WheelSetData_A.tres::Resource/WheelData::1960854534513009224::1790547995::0::1::::<><><>0<>0<><>::uid://dxchi8w4hd72b::::res://Vehicles/Wheels/SC_Wheel_data.gd<>uid://dk2057wx34wn3::::res://Scripts/Data/Wheels/Catalog/WheelSet_A/PF_WheelSet_a.tscn
-PF_WheelSet_a.tscn::PackedScene::7918461901272049078::1790543375::0::1::::<><><>0<>0<><>::
-::res://Scripts/Kart/::1790549359
-SC_Chassis_Info.gd::GDScript::118047833980768528::1790542146::0::1::::ChassisInfo<>CharacterBody3D<><>0<>0<><>::
-SC_kart_Controller.gd::GDScript::8376379585943432248::1790508667::0::1::::<>CharacterBody3D<><>0<>0<><>::
-SC_Kart_ControllerBackupV1.gd::GDScript::734709372045084343::1790426268::0::1::::<>CharacterBody3D<><>0<>0<><>::
-SC_VehicleTypes.gd::GDScript::3700701861565504338::1790549359::0::1::::VehicleTypes<>RefCounted<><>0<>0<><>::
-::res://Scripts/Race/::1790547844
-SC_Race_Checkpoint.gd::GDScript::7719008133312160556::1790524782::0::1::::RaceCheckpoint<>Area3D<><>0<>0<><>::
-SC_Race_Manager.gd::GDScript::7234145826528397690::1790526566::0::1::::<>Node<><>0<>0<><>::
-::res://Scripts/Wheels/::1790547887
-SC_Wheel_Mount.gd::GDScript::2251834230902149391::1790540075::0::1::::WheelMount<>Marker3D<><>0<>0<><>::
-::res://Speeders/::1796217035
-README.md::TextFile::-1::1796217035::0::1::::<><><>0<>0<><>::
-::res://Vehicles/::1790544482
-::res://Vehicles/Chassis/::1790549496
-SC_Chassis_Catalog.gd::GDScript::8827878903755168458::1790549496::0::1::::ChassisCatalog<>Resource<><>0<>0<><>::
-SC_Chassis_Data.gd::GDScript::2372582155485549089::1790549405::0::1::::ChassisData<>Resource<><>0<>0<><>::
-::res://Vehicles/Core/::1790549679
-SC_Vehicle_Assembler.gd::GDScript::6569347302141251507::1790549679::0::1::::VehicleAssembler<>Node3D<><>0<>0<><>::
-SC_Vehicle_Build.gd::GDScript::2419201775695894036::1790549392::0::1::::<>Node<><>0<>0<><>::
-::res://Vehicles/Wheels/::1790549496
-SC_Wheel_Catalog.gd::GDScript::2740050341577007707::1790549496::0::1::::WheelCatalog<>Resource<><>0<>0<><>::
-SC_Wheel_data.gd::GDScript::8778175284146161343::1790549415::0::1::::WheelData<>Resource<><>0<>0<><>::
+::res://Scripts/::1796218561
+::res://Scripts/Camera/::1796218561
+SC_Kart_Camera.gd::GDScript::5251923652891095414::1796218561::0::1::::<>Node3D<><>0<>0<><>::
+::res://Scripts/Data/::1796218561
+::res://Scripts/Data/Chassis/::1796218561
+::res://Scripts/Data/Chassis/Catalog/::1796247664
+DT_ChassisCatalog.tres::Resource/ChassisCatalog::9195038718249636527::1796247664::0::1::::<><><>0<>0<><>::uid://82kc1f17ev2x::::res://Vehicles/Chassis/SC_Chassis_Data.gd<>uid://dx1j41nqpvyas::::res://Vehicles/Chassis/SC_Chassis_Catalog.gd<>uid://d0diysurgg3u1::::res://Scripts/Data/Chassis/Catalog/ChassisA/DT_KartChassis_A.tres<>uid://besy0jv0x11yt::::res://Scripts/Data/Chassis/Catalog/ChassisB/DT_KartChassis_B.tres
+::res://Scripts/Data/Chassis/Catalog/ChassisA/::1796247664
+DT_KartChassis_A.tres::Resource/ChassisData::8920705847385221346::1796247664::0::1::::<><><>0<>0<><>::uid://bpmoy08jbl0ls::::res://Scripts/Data/Chassis/Catalog/ChassisA/PF_KartChassis_a.tscn<>uid://82kc1f17ev2x::::res://Vehicles/Chassis/SC_Chassis_Data.gd
+PF_KartChassis_a.tscn::PackedScene::3464920132737768244::1796247664::0::1::::<><><>0<>0<><>::uid://bxgh3swtepnk::::res://Scripts/Kart/SC_Chassis_Info.gd<>uid://7c2m7gn384ul::::res://Scripts/Wheels/SC_Wheel_Mount.gd
+::res://Scripts/Data/Chassis/Catalog/ChassisB/::1796247664
+PF_KartChassis_b.tscn::PackedScene::7446685887349675172::1796247544::0::1::::<><><>0<>0<><>::uid://bxgh3swtepnk::::res://Scripts/Kart/SC_Chassis_Info.gd<>uid://7c2m7gn384ul::::res://Scripts/Wheels/SC_Wheel_Mount.gd
+DT_KartChassis_B.tres::Resource/ChassisData::2705837216811042251::1796247664::0::1::::<><><>0<>0<><>::uid://82kc1f17ev2x::::res://Vehicles/Chassis/SC_Chassis_Data.gd<>uid://dedh3f357gv0o::::res://Scripts/Data/Chassis/Catalog/ChassisB/PF_KartChassis_b.tscn
+::res://Scripts/Data/Wheels/::1796218561
+::res://Scripts/Data/Wheels/Catalog/::1796218561
+DT_WheelCatalog.tres::Resource/WheelCatalog::3765933656460348987::1796218561::0::1::::<><><>0<>0<><>::uid://dxchi8w4hd72b::::res://Vehicles/Wheels/SC_Wheel_data.gd<>uid://bfbkh1qy5emi2::::res://Vehicles/Wheels/SC_Wheel_Catalog.gd<>uid://2638t1ryxlu3::::res://Scripts/Data/Wheels/Catalog/WheelSet_A/DT_WheelSetData_A.tres
+::res://Scripts/Data/Wheels/Catalog/WheelSet_A/::1796247749
+DT_WheelSetData_A.tres::Resource/WheelData::1960854534513009224::1796218561::0::1::::<><><>0<>0<><>::uid://dxchi8w4hd72b::::res://Vehicles/Wheels/SC_Wheel_data.gd<>uid://dk2057wx34wn3::::res://Scripts/Data/Wheels/Catalog/WheelSet_A/PF_WheelSet_a.tscn
+PF_WheelSet_a.tscn::PackedScene::7918461901272049078::1796218561::0::1::::<><><>0<>0<><>::
+::res://Scripts/Data/Wheels/Catalog/WheelSet_B/::0
+PF_WheelSet_b.tscn::PackedScene::7359723830532903236::1796247749::0::1::::<><><>0<>0<><>::
+::res://Scripts/Kart/::1796218561
+SC_Chassis_Info.gd::GDScript::118047833980768528::1796218561::0::1::::ChassisInfo<>CharacterBody3D<><>0<>0<><>::
+SC_kart_Controller.gd::GDScript::8376379585943432248::1796218561::0::1::::<>CharacterBody3D<><>0<>0<><>::
+SC_Kart_ControllerBackupV1.gd::GDScript::734709372045084343::1796218561::0::1::::<>CharacterBody3D<><>0<>0<><>::
+SC_VehicleTypes.gd::GDScript::3700701861565504338::1796218561::0::1::::VehicleTypes<>RefCounted<><>0<>0<><>::
+::res://Scripts/Race/::1796218561
+SC_Race_Checkpoint.gd::GDScript::7719008133312160556::1796218561::0::1::::RaceCheckpoint<>Area3D<><>0<>0<><>::
+SC_Race_Manager.gd::GDScript::7234145826528397690::1796218561::0::1::::<>Node<><>0<>0<><>::
+::res://Scripts/Wheels/::1796218561
+SC_Wheel_Mount.gd::GDScript::2251834230902149391::1796218561::0::1::::WheelMount<>Marker3D<><>0<>0<><>::
+::res://Vehicles/::1796218561
+::res://Vehicles/Chassis/::1796218561
+SC_Chassis_Catalog.gd::GDScript::8827878903755168458::1796218561::0::1::::ChassisCatalog<>Resource<><>0<>0<><>::
+SC_Chassis_Data.gd::GDScript::2372582155485549089::1796218561::0::1::::ChassisData<>Resource<><>0<>0<><>::
+::res://Vehicles/Core/::1796245574
+SC_Vehicle_Assembler.gd::GDScript::6569347302141251507::1796245574::0::1::::VehicleAssembler<>Node3D<><>0<>0<><>::
+SC_Vehicle_Build.gd::GDScript::2419201775695894036::1796218561::0::1::::<>Node<><>0<>0<><>::
+::res://Vehicles/Wheels/::1796218561
+SC_Wheel_Catalog.gd::GDScript::2740050341577007707::1796218561::0::1::::WheelCatalog<>Resource<><>0<>0<><>::
+SC_Wheel_data.gd::GDScript::8778175284146161343::1796218561::0::1::::WheelData<>Resource<><>0<>0<><>::

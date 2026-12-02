@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="WheelData" format=3 uid="uid://7b8d6khsgb3b"]
+
+[ext_resource type="Script" uid="uid://dxchi8w4hd72b" path="res://Vehicles/Wheels/SC_Wheel_data.gd" id="1_02jti"]
+[ext_resource type="PackedScene" uid="uid://dc4dtud0hqvey" path="res://Scripts/Data/Wheels/Catalog/WheelSet_B/PF_WheelSet_b.tscn" id="2_14fpy"]
+
+[resource]
+script = ExtResource("1_02jti")
+wheel_id = &"wheel_set_b"
+display_name = "Wheel Set B"
+wheel_set_scene = ExtResource("2_14fpy")
+weight = 1.2
+grip = 1.2
+drift = 0.6
+metadata/_custom_type_script = "uid://dxchi8w4hd72b"

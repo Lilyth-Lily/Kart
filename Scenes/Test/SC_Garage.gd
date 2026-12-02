@@ -1,3 +1,4 @@
+
 extends Node3D
 
 
@@ -8,7 +9,6 @@ extends Node3D
 @export_category("Vehicle Preview")
 
 @export var vehicle_preview: Node3D
-
 @export var vehicle_root_scene: PackedScene
 
 
@@ -19,7 +19,6 @@ extends Node3D
 @export_category("Catalogs")
 
 @export var chassis_catalog: ChassisCatalog
-
 @export var wheel_catalog: WheelCatalog
 
 
@@ -30,9 +29,7 @@ extends Node3D
 @export_category("Wheel UI")
 
 @export var prev_wheel_button: Button
-
 @export var wheel_name_label: Label
-
 @export var next_wheel_button: Button
 
 
@@ -43,9 +40,7 @@ extends Node3D
 @export_category("Chassis UI")
 
 @export var prev_chassis_button: Button
-
 @export var chassis_name_label: Label
-
 @export var next_chassis_button: Button
 
 
@@ -63,9 +58,7 @@ var vehicle_root_instance: Node3D = null
 func _ready() -> void:
 
 	setup_vehicle_preview()
-
 	connect_buttons()
-
 	update_labels()
 
 
@@ -76,39 +69,25 @@ func _ready() -> void:
 func setup_vehicle_preview() -> void:
 
 	if vehicle_preview == null:
-
 		push_error(
 			"GarageTest: VehiclePreview non assigné."
 		)
-
 		return
 
-
 	if vehicle_root_scene == null:
-
 		push_error(
 			"GarageTest: VehicleRootScene non assignée."
 		)
-
 		return
-
 
 	if vehicle_root_instance != null:
 
-		if is_instance_valid(
-			vehicle_root_instance
-		):
-
+		if is_instance_valid(vehicle_root_instance):
 			vehicle_root_instance.free()
-
 
 		vehicle_root_instance = null
 
-
-	var instance: Node = (
-		vehicle_root_scene.instantiate()
-	)
-
+	var instance: Node = vehicle_root_scene.instantiate()
 
 	if not instance is Node3D:
 
@@ -120,20 +99,11 @@ func setup_vehicle_preview() -> void:
 
 		return
 
+	vehicle_root_instance = instance as Node3D
 
-	vehicle_root_instance = (
-		instance as Node3D
-	)
+	vehicle_preview.add_child(vehicle_root_instance)
 
-
-	vehicle_preview.add_child(
-		vehicle_root_instance
-	)
-
-
-	vehicle_root_instance.transform = (
-		Transform3D.IDENTITY
-	)
+	vehicle_root_instance.transform = Transform3D.IDENTITY
 
 
 # ============================================================
@@ -147,40 +117,33 @@ func connect_buttons() -> void:
 		if not prev_wheel_button.pressed.is_connected(
 			_on_prev_wheel_pressed
 		):
-
 			prev_wheel_button.pressed.connect(
 				_on_prev_wheel_pressed
 			)
-
 
 	if next_wheel_button != null:
 
 		if not next_wheel_button.pressed.is_connected(
 			_on_next_wheel_pressed
 		):
-
 			next_wheel_button.pressed.connect(
 				_on_next_wheel_pressed
 			)
-
 
 	if prev_chassis_button != null:
 
 		if not prev_chassis_button.pressed.is_connected(
 			_on_prev_chassis_pressed
 		):
-
 			prev_chassis_button.pressed.connect(
 				_on_prev_chassis_pressed
 			)
-
 
 	if next_chassis_button != null:
 
 		if not next_chassis_button.pressed.is_connected(
 			_on_next_chassis_pressed
 		):
-
 			next_chassis_button.pressed.connect(
 				_on_next_chassis_pressed
 			)
@@ -192,21 +155,15 @@ func connect_buttons() -> void:
 
 func _on_prev_wheel_pressed() -> void:
 
-	change_wheels(
-		-1
-	)
+	change_wheels(-1)
 
 
 func _on_next_wheel_pressed() -> void:
 
-	change_wheels(
-		1
-	)
+	change_wheels(1)
 
 
-func change_wheels(
-	direction: int
-) -> void:
+func change_wheels(direction: int) -> void:
 
 	if wheel_catalog == null:
 
@@ -216,19 +173,15 @@ func change_wheels(
 
 		return
 
-
 	var new_id: StringName = (
-		wheel_catalog.get_next_id(
+		wheel_catalog.get_next_compatible_id(
 			CurrentVehicleBuild.wheel_id,
+			CurrentVehicleBuild.vehicle_type,
 			direction
 		)
 	)
 
-
-	CurrentVehicleBuild.set_wheels(
-		new_id
-	)
-
+	CurrentVehicleBuild.set_wheels(new_id)
 
 	update_wheel_label()
 
@@ -239,21 +192,15 @@ func change_wheels(
 
 func _on_prev_chassis_pressed() -> void:
 
-	change_chassis(
-		-1
-	)
+	change_chassis(-1)
 
 
 func _on_next_chassis_pressed() -> void:
 
-	change_chassis(
-		1
-	)
+	change_chassis(1)
 
 
-func change_chassis(
-	direction: int
-) -> void:
+func change_chassis(direction: int) -> void:
 
 	if chassis_catalog == null:
 
@@ -263,19 +210,15 @@ func change_chassis(
 
 		return
 
-
 	var new_id: StringName = (
-		chassis_catalog.get_next_id(
+		chassis_catalog.get_next_compatible_id(
 			CurrentVehicleBuild.chassis_id,
+			CurrentVehicleBuild.vehicle_type,
 			direction
 		)
 	)
 
-
-	CurrentVehicleBuild.set_chassis(
-		new_id
-	)
-
+	CurrentVehicleBuild.set_chassis(new_id)
 
 	update_chassis_label()
 
@@ -287,7 +230,6 @@ func change_chassis(
 func update_labels() -> void:
 
 	update_wheel_label()
-
 	update_chassis_label()
 
 
@@ -296,13 +238,11 @@ func update_wheel_label() -> void:
 	if wheel_name_label == null:
 		return
 
-
 	if wheel_catalog == null:
 
 		wheel_name_label.text = "No Wheel Catalog"
 
 		return
-
 
 	var data: WheelData = (
 		wheel_catalog.get_wheel_by_id(
@@ -310,17 +250,13 @@ func update_wheel_label() -> void:
 		)
 	)
 
-
 	if data == null:
 
 		wheel_name_label.text = "Unknown Wheels"
 
 		return
 
-
-	wheel_name_label.text = (
-		data.display_name
-	)
+	wheel_name_label.text = data.display_name
 
 
 func update_chassis_label() -> void:
@@ -328,13 +264,11 @@ func update_chassis_label() -> void:
 	if chassis_name_label == null:
 		return
 
-
 	if chassis_catalog == null:
 
 		chassis_name_label.text = "No Chassis Catalog"
 
 		return
-
 
 	var data: ChassisData = (
 		chassis_catalog.get_chassis_by_id(
@@ -342,14 +276,10 @@ func update_chassis_label() -> void:
 		)
 	)
 
-
 	if data == null:
 
 		chassis_name_label.text = "Unknown Chassis"
 
 		return
 
-
-	chassis_name_label.text = (
-		data.display_name
-	)
+	chassis_name_label.text = data.display_name
