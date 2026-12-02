@@ -1,0 +1,74 @@
+[gd_scene format=3 uid="uid://dw215pes6y2oi"]
+
+[ext_resource type="Script" uid="uid://hqkydi6cp4nx" path="res://Scenes/UI/TitleScreen/SC_Title_Screen.gd" id="1_yh7nw"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_u0vvk"]
+font_size = 96
+
+[sub_resource type="LabelSettings" id="LabelSettings_0fngm"]
+font_size = 24
+
+[node name="TitleScreen" type="Control" unique_id=5439519]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_yh7nw")
+
+[node name="Background" type="ColorRect" parent="." unique_id=1211957250]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.08235294, 0.08235294, 0.12156863, 1)
+
+[node name="Trailer" type="VideoStreamPlayer" parent="." unique_id=809148353]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+autoplay = true
+expand = true
+loop = true
+
+[node name="Overlay" type="ColorRect" parent="." unique_id=1257347693]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0, 0, 0, 0.4)
+
+[node name="CenterContainer" type="CenterContainer" parent="." unique_id=2078332347]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="VBoxContainer" type="VBoxContainer" parent="CenterContainer" unique_id=367018039]
+layout_mode = 2
+theme_override_constants/separation = 32
+alignment = 1
+
+[node name="GameTitle" type="Label" parent="CenterContainer/VBoxContainer" unique_id=1457288578]
+layout_mode = 2
+text = "BETTER MK"
+label_settings = SubResource("LabelSettings_u0vvk")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="PressAnyButton" type="Label" parent="CenterContainer/VBoxContainer" unique_id=875072216]
+layout_mode = 2
+text = "PRESS ANY BUTTON"
+label_settings = SubResource("LabelSettings_0fngm")
+horizontal_alignment = 1
+vertical_alignment = 1

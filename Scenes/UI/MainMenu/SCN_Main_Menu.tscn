@@ -1,0 +1,71 @@
+[gd_scene format=3 uid="uid://7u3cmvbmvq15"]
+
+[ext_resource type="Script" uid="uid://b57j3l2ur85yh" path="res://Scenes/UI/MainMenu/SC_Main_Menu.gd" id="1_k6x13"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_u0vvk"]
+font_size = 72
+
+[node name="MainMenu" type="Control" unique_id=422830190]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_k6x13")
+
+[node name="Background" type="ColorRect" parent="." unique_id=323032033]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.08235294, 0.08235294, 0.12156863, 1)
+
+[node name="CenterContainer" type="CenterContainer" parent="." unique_id=909762251]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="VBoxContainer" type="VBoxContainer" parent="CenterContainer" unique_id=1904802044]
+layout_mode = 2
+theme_override_constants/separation = 16
+alignment = 1
+
+[node name="GameTitle" type="Label" parent="CenterContainer/VBoxContainer" unique_id=1292441081]
+layout_mode = 2
+text = "BETTER MK"
+label_settings = SubResource("LabelSettings_u0vvk")
+horizontal_alignment = 1
+
+[node name="Spacer" type="Control" parent="CenterContainer/VBoxContainer" unique_id=154401130]
+custom_minimum_size = Vector2(0, 24)
+layout_mode = 2
+
+[node name="PlayButton" type="Button" parent="CenterContainer/VBoxContainer" unique_id=1208546419]
+custom_minimum_size = Vector2(320, 56)
+layout_mode = 2
+theme_override_font_sizes/font_size = 24
+text = "PLAY"
+
+[node name="GarageButton" type="Button" parent="CenterContainer/VBoxContainer" unique_id=431180360]
+custom_minimum_size = Vector2(320, 56)
+layout_mode = 2
+theme_override_font_sizes/font_size = 24
+text = "GARAGE"
+
+[node name="OptionsButton" type="Button" parent="CenterContainer/VBoxContainer" unique_id=6576465]
+custom_minimum_size = Vector2(320, 56)
+layout_mode = 2
+theme_override_font_sizes/font_size = 24
+text = "OPTIONS"
+
+[node name="QuitButton" type="Button" parent="CenterContainer/VBoxContainer" unique_id=1823327153]
+custom_minimum_size = Vector2(320, 56)
+layout_mode = 2
+theme_override_font_sizes/font_size = 24
+text = "QUIT"

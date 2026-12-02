@@ -1,12 +1,5 @@
-res://Scenes/Test/PF_Kart.tscn
-res://Vehicles/Core/SC_Vehicle_Assembler.gd
-res://Scenes/Test/SCN_garage_test.tscn
-res://Scenes/Test/SC_Garage.gd
-res://Scripts/Data/Chassis/Catalog/ChassisB/PF_KartChassis_b.tscn
-res://Scripts/Data/Chassis/Catalog/ChassisA/PF_KartChassis_a.tscn
-res://Scripts/Data/Chassis/Catalog/ChassisA/DT_KartChassis_A.tres
-res://Scripts/Data/Chassis/Catalog/DT_ChassisCatalog.tres
-res://Scripts/Data/Chassis/Catalog/ChassisB/DT_KartChassis_B.tres
-res://Scripts/Data/Wheels/Catalog/WheelSet_B/PF_WheelSet_b.tscn
-res://Scripts/Data/Wheels/Catalog/WheelSet_B/Dt_WheelSetData_B.tres
-res://Scripts/Data/Wheels/Catalog/DT_WheelCatalog.tres
+res://Scenes/UI/TitleScreen/SCN_Title_Screen.tscn
+res://Scenes/UI/MainMenu/SCN_Main_Menu.tscn
+res://Scenes/UI/MainMenu/SC_Main_Menu.gd
+res://Scripts/Managers/SC_scene_Manager.gd
+res://Scripts/Managers/SC_Pause_Manager.gd
