@@ -1,3 +1,6 @@
 res://Scenes/UI/PauseMenu/PF_Pause_Menu.tscn
-res://Scenes/UI/PauseMenu/SC_Pause_Menu.gd
 res://Scripts/Managers/SC_Pause_Manager.gd
+res://Scenes/UI/PlayMenu/SCN_Play_Menu.tscn
+res://Scripts/Managers/SC_scene_Manager.gd
+res://Scenes/UI/MainMenu/SC_Main_Menu.gd
+res://Scenes/UI/PlayMenu/SC_Play_Menu.gd

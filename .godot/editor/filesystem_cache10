@@ -1,5 +1,5 @@
 78098b89c88a74ebe8c20117b8754620
-::res://::1796250565
+::res://::1796254108
 icon.svg::CompressedTexture2D::6600670022204320083::1796218561::1796218561::1::::<><><>0<>0<>30b6cbff04c3ae81edcdb17d7c63ce49<>res://.godot/imported/icon.svg-218a8f2b3041327d8a5756f3a245f83b.ctex::
 PF_kart_concept_2.tscn::PackedScene::4041738687321425758::1796218561::0::1::::<><><>0<>0<><>::uid://dn0h6gooph1jb::::res://Assets/Models/Kart_concept 2.glb
 PF_VehiculeRoot.tscn::PackedScene::9187734307207777572::1796218561::0::1::::<><><>0<>0<><>::uid://c0uigp7qe47w6::::res://Vehicles/Core/SC_Vehicle_Assembler.gd<>uid://d4ae7dt5fhpop::::res://Scripts/Data/Chassis/Catalog/DT_ChassisCatalog.tres<>uid://btwim27aqtdih::::res://Scripts/Data/Wheels/Catalog/DT_WheelCatalog.tres
@@ -38,9 +38,15 @@ SC_Kart_Visuals.gd::GDScript::4504293380784151371::1796218561::0::1::::<>Node3D<
 SC_Race_Hud.gd::GDScript::4588801361141973648::1796218561::0::1::::<>CanvasLayer<><>0<>0<><>::
 SC_Vehicle_Preview.gd::GDScript::2094948106445469875::1796218561::0::1::::<>Node3D<><>0<>0<><>::
 ::res://Scenes/Tracks/::1790377988
-::res://Scenes/UI/::1796249733
-::res://Scenes/UI/TitleScreen/::1796250539
-SCN_Title_Screen.tscn::PackedScene::8760787820994413376::1796250539::0::1::::<><><>0<>0<><>::
+::res://Scenes/UI/::1796252572
+::res://Scenes/UI/MainMenu/::1796252221
+SCN_Main_Menu.tscn::PackedScene::2289034861666913306::1796252221::0::1::::<><><>0<>0<><>::uid://b57j3l2ur85yh::::res://Scenes/UI/MainMenu/SC_Main_Menu.gd
+SC_Main_Menu.gd::GDScript::4558743156527550215::1796251314::0::1::::<>Control<><>0<>0<><>::
+::res://Scenes/UI/PauseMenu/::1796253383
+PF_Pause_Menu.tscn::PackedScene::4973512903239300592::1796253383::0::1::::<><><>0<>0<><>::uid://okqfag5abofk::::res://Scenes/UI/PauseMenu/SC_Pause_Menu.gd
+SC_Pause_Menu.gd::GDScript::1004267999958783924::1796253061::0::1::::<>CanvasLayer<><>0<>0<><>::
+::res://Scenes/UI/TitleScreen/::1796251665
+SCN_Title_Screen.tscn::PackedScene::8760787820994413376::1796251665::0::1::::<><><>0<>0<><>::uid://hqkydi6cp4nx::::res://Scenes/UI/TitleScreen/SC_Title_Screen.gd
 SC_Title_Screen.gd::GDScript::525002149852845373::1796250326::0::1::::<>Control<><>0<>0<><>::
 ::res://Scripts/::1796249494
 ::res://Scripts/Camera/::1796218561
@@ -69,8 +75,9 @@ SC_Chassis_Info.gd::GDScript::118047833980768528::1796218561::0::1::::ChassisInf
 SC_kart_Controller.gd::GDScript::8376379585943432248::1796218561::0::1::::<>CharacterBody3D<><>0<>0<><>::
 SC_Kart_ControllerBackupV1.gd::GDScript::734709372045084343::1796218561::0::1::::<>CharacterBody3D<><>0<>0<><>::
 SC_VehicleTypes.gd::GDScript::3700701861565504338::1796218561::0::1::::VehicleTypes<>RefCounted<><>0<>0<><>::
-::res://Scripts/Managers/::1796249546
-SC_scene_Manager.gd::GDScript::6095871347591329699::1796249546::0::1::::<>Node<><>0<>0<><>::
+::res://Scripts/Managers/::1796253120
+SC_Pause_Manager.gd::GDScript::6756897399401908015::1796253120::0::1::::<>Node<><>0<>0<><>::
+SC_scene_Manager.gd::GDScript::6095871347591329699::1796251503::0::1::::<>Node<><>0<>0<><>::
 ::res://Scripts/Race/::1796218561
 SC_Race_Checkpoint.gd::GDScript::7719008133312160556::1796218561::0::1::::RaceCheckpoint<>Area3D<><>0<>0<><>::
 SC_Race_Manager.gd::GDScript::7234145826528397690::1796218561::0::1::::<>Node<><>0<>0<><>::

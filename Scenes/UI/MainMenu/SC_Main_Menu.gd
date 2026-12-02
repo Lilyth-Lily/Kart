@@ -3,7 +3,7 @@ extends Control
 
 
 # ============================================================
-# NODE REFERENCES
+# REFERENCES
 # ============================================================
 
 @onready var play_button: Button = \
@@ -28,14 +28,11 @@ func _ready() -> void:
 	Input.mouse_mode = Input.MOUSE_MODE_VISIBLE
 
 	connect_buttons()
+
 	setup_focus()
 
 	play_button.grab_focus.call_deferred()
 
-
-# ============================================================
-# BUTTON CONNECTIONS
-# ============================================================
 
 func connect_buttons() -> void:
 
@@ -49,7 +46,7 @@ func connect_buttons() -> void:
 
 
 # ============================================================
-# MENU NAVIGATION
+# FOCUS NAVIGATION
 # ============================================================
 
 func setup_focus() -> void:
@@ -65,13 +62,11 @@ func setup_focus() -> void:
 
 		var current: Button = buttons[i]
 
-		var previous: Button = buttons[
-			posmod(i - 1, buttons.size())
-		]
+		var previous: Button = \
+			buttons[posmod(i - 1, buttons.size())]
 
-		var next: Button = buttons[
-			posmod(i + 1, buttons.size())
-		]
+		var next: Button = \
+			buttons[posmod(i + 1, buttons.size())]
 
 		current.focus_mode = Control.FOCUS_ALL
 
@@ -88,16 +83,17 @@ func setup_focus() -> void:
 			current.get_path_to(next)
 
 		current.focus_neighbor_left = NodePath(".")
+
 		current.focus_neighbor_right = NodePath(".")
 
 
 # ============================================================
-# BUTTON ACTIONS
+# BUTTON CALLBACKS
 # ============================================================
 
 func _on_play_pressed() -> void:
 
-	SceneManager.go_to_race()
+	SceneManager.go_to_play_menu()
 
 
 func _on_garage_pressed() -> void:
@@ -110,6 +106,7 @@ func _on_options_pressed() -> void:
 	if not ResourceLoader.exists(SceneManager.OPTIONS):
 
 		print("MainMenu: Options coming soon.")
+
 		return
 
 	SceneManager.go_to_options()
@@ -121,7 +118,7 @@ func _on_quit_pressed() -> void:
 
 
 # ============================================================
-# BACK NAVIGATION
+# INPUT
 # ============================================================
 
 func _unhandled_input(event: InputEvent) -> void:

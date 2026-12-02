@@ -57,6 +57,17 @@ func _input(event: InputEvent) -> void:
 	if SceneManager.is_transitioning:
 		return
 
+	if SceneManager.is_in_garage():
+
+		if event.is_action_pressed("ui_cancel") \
+		or event.is_action_pressed("pause"):
+
+			get_viewport().set_input_as_handled()
+
+			SceneManager.go_to_main_menu()
+
+		return
+
 	if not can_pause():
 		return
 
@@ -73,10 +84,7 @@ func _input(event: InputEvent) -> void:
 
 func can_pause() -> bool:
 
-	return (
-		SceneManager.is_in_race()
-		or SceneManager.is_in_garage()
-	)
+	return SceneManager.is_in_race()
 
 
 func is_paused() -> bool:
