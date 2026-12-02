@@ -1,0 +1,93 @@
+[gd_scene format=3 uid="uid://bkojh3bpdurst"]
+
+[ext_resource type="Script" uid="uid://ocwshhod6lbr" path="res://Scenes/Test/SC_Garage.gd" id="1_vsnup"]
+[ext_resource type="PackedScene" uid="uid://d35uv22gbifb5" path="res://PF_VehiculeRoot.tscn" id="2_g1a7t"]
+[ext_resource type="Resource" uid="uid://d4ae7dt5fhpop" path="res://Scripts/Data/Chassis/Catalog/DT_ChassisCatalog.tres" id="3_vsnup"]
+[ext_resource type="Resource" uid="uid://btwim27aqtdih" path="res://Scripts/Data/Wheels/Catalog/DT_WheelCatalog.tres" id="4_kg4hs"]
+[ext_resource type="Script" uid="uid://432qvs8tcl2r" path="res://Scenes/Test/SC_Vehicle_Preview.gd" id="5_wtanr"]
+
+[sub_resource type="PlaneMesh" id="PlaneMesh_u0vvk"]
+size = Vector2(6, 6)
+
+[sub_resource type="ConcavePolygonShape3D" id="ConcavePolygonShape3D_232q6"]
+data = PackedVector3Array(3, 0, 3, -3, 0, 3, 3, 0, -3, -3, 0, 3, -3, 0, -3, 3, 0, -3)
+
+[node name="GarageTest" type="Node3D" unique_id=61218860 node_paths=PackedStringArray("vehicle_preview", "prev_wheel_button", "wheel_name_label", "next_wheel_button", "prev_chassis_button", "chassis_name_label", "next_chassis_button")]
+script = ExtResource("1_vsnup")
+vehicle_preview = NodePath("VehiclePreview")
+vehicle_root_scene = ExtResource("2_g1a7t")
+chassis_catalog = ExtResource("3_vsnup")
+wheel_catalog = ExtResource("4_kg4hs")
+prev_wheel_button = NodePath("UI/UI_WheelContainer/PrevWheelButton")
+wheel_name_label = NodePath("UI/UI_WheelContainer/WheelNameLabel")
+next_wheel_button = NodePath("UI/UI_WheelContainer/NextWheelButton")
+prev_chassis_button = NodePath("UI/UI_ChassisContainer/PrevChassisButton")
+chassis_name_label = NodePath("UI/UI_ChassisContainer/ChassisNameLabel")
+next_chassis_button = NodePath("UI/UI_ChassisContainer/NextChassisButton")
+
+[node name="VehiclePreview" type="Node3D" parent="." unique_id=1401418297]
+script = ExtResource("5_wtanr")
+
+[node name="Camera3D" type="Camera3D" parent="." unique_id=1878375099]
+transform = Transform3D(-0.8038568, -0.1778763, 0.567604, 0, 0.95424026, 0.2990408, -0.5948229, 0.24038596, -0.76707256, 2.418795, 2, -3)
+projection = 1
+size = 3.236
+near = 0.075
+
+[node name="UI" type="CanvasLayer" parent="." unique_id=729558821]
+
+[node name="UI_WheelContainer" type="HBoxContainer" parent="UI" unique_id=224098418]
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -20.0
+offset_top = -40.0
+offset_right = 20.0
+grow_horizontal = 2
+grow_vertical = 0
+alignment = 1
+
+[node name="PrevWheelButton" type="Button" parent="UI/UI_WheelContainer" unique_id=689087440]
+layout_mode = 2
+text = " < "
+
+[node name="WheelNameLabel" type="Label" parent="UI/UI_WheelContainer" unique_id=1668187182]
+layout_mode = 2
+
+[node name="NextWheelButton" type="Button" parent="UI/UI_WheelContainer" unique_id=329920603]
+layout_mode = 2
+text = " > "
+
+[node name="UI_ChassisContainer" type="HBoxContainer" parent="UI" unique_id=1667333833]
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -20.0
+offset_right = 20.0
+offset_bottom = 40.0
+grow_horizontal = 2
+alignment = 1
+
+[node name="PrevChassisButton" type="Button" parent="UI/UI_ChassisContainer" unique_id=719498252]
+layout_mode = 2
+text = " < "
+
+[node name="ChassisNameLabel" type="Label" parent="UI/UI_ChassisContainer" unique_id=1810193175]
+layout_mode = 2
+
+[node name="NextChassisButton" type="Button" parent="UI/UI_ChassisContainer" unique_id=1352772484]
+layout_mode = 2
+text = " > "
+
+[node name="Floor" type="StaticBody3D" parent="." unique_id=87678799]
+
+[node name="Plane" type="MeshInstance3D" parent="Floor" unique_id=956564518]
+mesh = SubResource("PlaneMesh_u0vvk")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Floor" unique_id=1138830268]
+shape = SubResource("ConcavePolygonShape3D_232q6")
+
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="." unique_id=1541387]
+transform = Transform3D(0.8660254, -3.476048e-08, 0.5, -0.4330127, -0.50000006, 0.75, 0.25, -0.8660254, -0.43301275, 7.306922, 1.8463359, -3.0195198)

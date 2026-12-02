@@ -1,0 +1,21 @@
+[gd_scene format=3 uid="uid://d35uv22gbifb5"]
+
+[ext_resource type="Script" uid="uid://c0uigp7qe47w6" path="res://Vehicles/Core/SC_Vehicle_Assembler.gd" id="1_b3227"]
+[ext_resource type="Resource" uid="uid://d4ae7dt5fhpop" path="res://Scripts/Data/Chassis/Catalog/DT_ChassisCatalog.tres" id="2_gf4ty"]
+[ext_resource type="Resource" uid="uid://btwim27aqtdih" path="res://Scripts/Data/Wheels/Catalog/DT_WheelCatalog.tres" id="3_03t1n"]
+
+[node name="VehiculeRoot" type="Node3D" unique_id=1772084625 node_paths=PackedStringArray("chassis_container") groups=["kart"]]
+script = ExtResource("1_b3227")
+chassis_catalog = ExtResource("2_gf4ty")
+wheel_catalog = ExtResource("3_03t1n")
+chassis_container = NodePath("ChassisContainer")
+
+[node name="Audio" type="Node3D" parent="." unique_id=1061858274]
+
+[node name="ChassisContainer" type="Node3D" parent="." unique_id=617571343]
+
+[node name="CameraRig" type="Node3D" parent="." unique_id=85851721]
+
+[node name="VFX" type="Node3D" parent="." unique_id=1335250123]
+
+[node name="SurfaceDetector" type="Node3D" parent="." unique_id=317278048]

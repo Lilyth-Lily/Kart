@@ -1,0 +1,11 @@
+[gd_resource type="Resource" script_class="WheelData" format=3 uid="uid://2638t1ryxlu3"]
+
+[ext_resource type="Script" uid="uid://dxchi8w4hd72b" path="res://Vehicles/Wheels/SC_Wheel_data.gd" id="1_gocg2"]
+[ext_resource type="PackedScene" uid="uid://dk2057wx34wn3" path="res://Scripts/Data/Wheels/Catalog/WheelSet_A/PF_WheelSet_a.tscn" id="2_w455x"]
+
+[resource]
+script = ExtResource("1_gocg2")
+wheel_id = &"wheel_set_a"
+display_name = "Wheel Set A"
+wheel_set_scene = ExtResource("2_w455x")
+metadata/_custom_type_script = "uid://dxchi8w4hd72b"

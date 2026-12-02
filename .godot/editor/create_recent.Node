@@ -1,0 +1,15 @@
+DirectionalLight3D
+StaticBody3D
+MeshInstance3D
+HBoxContainer
+Label
+Button
+CanvasLayer
+Camera3D
+Node3D
+Marker3D
+CharacterBody3D
+CollisionShape3D
+VBoxContainer
+PanelContainer
+Area3D

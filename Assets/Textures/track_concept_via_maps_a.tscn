@@ -1,0 +1,8 @@
+[gd_scene format=3 uid="uid://j0fasj3g0olp"]
+
+[ext_resource type="PackedScene" uid="uid://qaut8r584juh" path="res://Assets/Models/Track ConceptViaMapsA.glb" id="1_u8os6"]
+
+[node name="Track ConceptViaMapsA" unique_id=2104551916 instance=ExtResource("1_u8os6")]
+
+[node name="Plane" parent="." index="0" unique_id=959309588]
+transform = Transform3D(10, 0, 0, 0, 10, 0, 0, 0, 10, 0, -10, 0)
