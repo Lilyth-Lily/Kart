@@ -1,5 +1,4 @@
-res://Scenes/Test/Automated/Persistence/SCN_Player_Records_Test.tscn.tscn
-res://Scripts/Managers/SC_Player_Data.gd
-res://Scenes/Test/Prototypes/Garage/SCN_garage_test.tscn
 res://Scenes/Test/Automated/Persistence/SCN_Player_Data_Test.tscn
-res://Scenes/Test/Automated/Persistence/SC_Player_Data_Test.gd
+res://Scripts/Persistence/SC_Save_Storage.gd
+res://Scenes/Test/Automated/Persistence/SCN_Save_Storage_Test.tscn
+res://Scenes/Test/Automated/Persistence/SC_Save_Storage_Test.gd
