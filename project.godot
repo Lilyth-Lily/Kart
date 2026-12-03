@@ -22,6 +22,7 @@ SceneManager="*uid://cs35d0ygh35tv"
 PauseManager="*uid://c3jdd3ukaaaot"
 GameSession="*uid://btj0hpu1s7tyo"
 TimeTrialSession="*uid://ddijrjc1x67wg"
+PlayerData="*uid://dpb34hrm56r7k"
 
 [display]
 

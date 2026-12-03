@@ -29,8 +29,7 @@ next_chassis_button = NodePath("UI/UI_ChassisContainer/NextChassisButton")
 script = ExtResource("5_wtanr")
 
 [node name="Camera3D" type="Camera3D" parent="." unique_id=1878375099]
-transform = Transform3D(-0.8038568, -0.1778763, 0.567604, 0, 0.95424026, 0.2990408, -0.5948229, 0.24038596, -0.76707256, 2.418795, 2, -3)
-projection = 1
+transform = Transform3D(-0.8038568, -0.17787631, 0.567604, 0, 0.9542403, 0.2990408, -0.5948229, 0.24038598, -0.76707256, 2.418795, 1.0634186, -3)
 size = 3.236
 near = 0.075
 

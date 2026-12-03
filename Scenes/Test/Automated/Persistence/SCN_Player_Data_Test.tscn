@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://dxtpw8aea8sqr"]
+
+[ext_resource type="Script" uid="uid://dh302wygpa4ri" path="res://Scenes/Test/Automated/Persistence/SC_Player_Data_Test.gd" id="1_fppur"]
+
+[node name="PlayerDataTest" type="Node" unique_id=48857093]
+script = ExtResource("1_fppur")
