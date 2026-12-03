@@ -1,4 +1,7 @@
-res://Scenes/Test/Automated/Persistence/SCN_Player_Data_Test.tscn
-res://Scripts/Persistence/SC_Save_Storage.gd
 res://Scenes/Test/Automated/Persistence/SCN_Save_Storage_Test.tscn
-res://Scenes/Test/Automated/Persistence/SC_Save_Storage_Test.gd
+res://Scripts/Persistence/SC_Save_Transaction.gd
+res://Scenes/Test/Automated/Persistence/SCN_Save_Transaction_Test.tscn
+res://Scenes/Test/Automated/Persistence/SC_Save_Transaction_Test.gd
+res://Scripts/Persistence/SC_Save_Validator.gd
+res://Scenes/Test/Automated/Persistence/SCN_Save_Validator_Test.tscn
+res://Scenes/Test/Automated/Persistence/SC_Save_Validator_Test.gd

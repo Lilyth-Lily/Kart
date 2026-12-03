@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://du1026d460mvn"]
+
+[ext_resource type="Script" uid="uid://dhykyypkh2b8t" path="res://Scenes/Test/Automated/Persistence/SC_Save_Validator_Test.gd" id="1_rn6ad"]
+
+[node name="SaveValidatorTest" type="Node" unique_id=1704719653]
+script = ExtResource("1_rn6ad")
