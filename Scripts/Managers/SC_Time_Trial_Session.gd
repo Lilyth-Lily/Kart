@@ -2,11 +2,25 @@
 extends Node
 
 
+# ============================================================
+# SIGNALS
+# ============================================================
+
 signal results_updated
 
+signal race_result_registered(result: RaceResult)
+
+
+# ============================================================
+# MANAGER
+# ============================================================
 
 var manager: TimeTrialManager = null
 
+
+# ============================================================
+# INITIALIZATION
+# ============================================================
 
 func _ready() -> void:
 
@@ -59,6 +73,12 @@ func start_session(track_id: String) -> bool:
 
 		return false
 
+	print("")
+	print("========== TIME TRIAL SESSION ==========")
+	print("Session ID: ", manager.session_id)
+	print("Track: ", track_id)
+	print("========================================")
+
 	SceneManager.go_to_race()
 
 	return true
@@ -74,6 +94,14 @@ func is_active() -> bool:
 	)
 
 
+func get_session_id() -> String:
+
+	if not is_active():
+		return ""
+
+	return manager.session_id
+
+
 # ============================================================
 # ATTEMPTS
 # ============================================================
@@ -85,6 +113,45 @@ func start_attempt() -> bool:
 
 	return manager.start_attempt()
 
+
+func complete_attempt_with_result(
+	result: RaceResult
+) -> bool:
+
+	if not is_active():
+		return false
+
+	if result == null:
+		return false
+
+	var current_track: TrackData = (
+		GameSession.get_current_track()
+	)
+
+	if current_track == null:
+		return false
+
+	if result.track_id != current_track.track_id:
+		return false
+
+	if result.track_version != current_track.track_version:
+		return false
+
+	if not manager.complete_attempt_with_result(result):
+		return false
+
+	print_session_results()
+
+	race_result_registered.emit(result)
+
+	results_updated.emit()
+
+	return true
+
+
+# ============================================================
+# LEGACY COMPLETION
+# ============================================================
 
 func complete_attempt(
 	race_time: float,
@@ -106,6 +173,10 @@ func complete_attempt(
 
 	return true
 
+
+# ============================================================
+# RETRY
+# ============================================================
 
 func retry_attempt() -> bool:
 
@@ -129,7 +200,35 @@ func retry_attempt() -> bool:
 
 
 # ============================================================
-# RESULTS
+# RESULT ACCESS
+# ============================================================
+
+func get_last_result() -> RaceResult:
+
+	if not is_active():
+		return null
+
+	return manager.last_result
+
+
+func get_best_race_result() -> RaceResult:
+
+	if not is_active():
+		return null
+
+	return manager.session_best_race_result
+
+
+func get_best_lap_result() -> RaceResult:
+
+	if not is_active():
+		return null
+
+	return manager.session_best_lap_result
+
+
+# ============================================================
+# RESULTS OUTPUT
 # ============================================================
 
 func print_session_results() -> void:
@@ -139,6 +238,8 @@ func print_session_results() -> void:
 
 	print("")
 	print("========== TIME TRIAL RESULTS ==========")
+
+	print("Session ID: ", manager.session_id)
 
 	print(
 		"Track: ",
@@ -169,6 +270,45 @@ func print_session_results() -> void:
 		"Session best lap: ",
 		manager.session_best_lap_time
 	)
+
+	# --------------------------------------------------------
+	# STRUCTURED RESULT
+	# --------------------------------------------------------
+
+	if manager.last_result != null:
+
+		var result: RaceResult = manager.last_result
+
+		print("")
+		print("---------- RACE RESULT ----------")
+
+		print("Result ID: ", result.result_id)
+		print("Record key: ", result.get_record_key())
+		print("Participant: ", result.participant_id)
+		print("Vehicle build: ", result.get_vehicle_build())
+		print("Lap times: ", result.lap_times)
+		print("Completed laps: ", result.completed_laps)
+		print("Expected laps: ", result.expected_laps)
+		print("Average lap: ", result.get_average_lap_time())
+		print("Valid result: ", result.is_valid())
+
+	# --------------------------------------------------------
+	# BEST RESULT IDENTIFICATION
+	# --------------------------------------------------------
+
+	if manager.session_best_race_result != null:
+
+		print(
+			"Best race result ID: ",
+			manager.session_best_race_result.result_id
+		)
+
+	if manager.session_best_lap_result != null:
+
+		print(
+			"Best lap result ID: ",
+			manager.session_best_lap_result.result_id
+		)
 
 	print("========================================")
 

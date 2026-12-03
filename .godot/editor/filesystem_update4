@@ -1,4 +1,4 @@
-res://Scripts/Data/Chassis/Catalog/ChassisA/PF_KartChassis_a.tscn
-res://Scripts/Race/SC_Race_Result.gd
 res://Scenes/Test/SCN_Race_Result_Test.tscn
-res://Scenes/Test/SC_Race_Result_Test.gd
+res://Scripts/GameModes/SC_Time_Trial_Manager.gd
+res://Scripts/Managers/SC_Time_Trial_Session.gd
+res://Scenes/Test/SC_Time_Trial_Bridge.gd

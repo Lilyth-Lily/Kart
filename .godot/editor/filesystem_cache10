@@ -1,5 +1,5 @@
 78098b89c88a74ebe8c20117b8754620
-::res://::1796304799
+::res://::1796305097
 icon.svg::CompressedTexture2D::6600670022204320083::1796218561::1796218561::1::::<><><>0<>0<>30b6cbff04c3ae81edcdb17d7c63ce49<>res://.godot/imported/icon.svg-218a8f2b3041327d8a5756f3a245f83b.ctex::
 PF_kart_concept_2.tscn::PackedScene::4041738687321425758::1796218561::0::1::::<><><>0<>0<><>::uid://dn0h6gooph1jb::::res://Assets/Models/Kart_concept 2.glb
 PF_VehiculeRoot.tscn::PackedScene::9187734307207777572::1796218561::0::1::::<><><>0<>0<><>::uid://c0uigp7qe47w6::::res://Vehicles/Core/SC_Vehicle_Assembler.gd<>uid://d4ae7dt5fhpop::::res://Scripts/Data/Chassis/Catalog/DT_ChassisCatalog.tres<>uid://btwim27aqtdih::::res://Scripts/Data/Wheels/Catalog/DT_WheelCatalog.tres
@@ -39,13 +39,14 @@ TRK_Test_1.tres::Resource/TrackData::2641969178440785718::1796294663::0::1::::<>
 ::res://Scenes/::1796218561
 ::res://Scenes/Characters/::1790378185
 ::res://Scenes/Kart/::1790377977
-::res://Scenes/Test/::1796302181
+::res://Scenes/Test/::1796305027
 PF_Kart.tscn::PackedScene::487382288925882659::1796286763::0::1::::<><><>0<>0<><>::uid://drlt0owpn6mr5::::res://Scripts/Kart/SC_kart_Controller.gd<>uid://b5f6b3klglw4b::::res://Scenes/Test/SC_Kart_Visuals.gd<>uid://cg3coea5e03fu::::res://Scripts/Camera/SC_Kart_Camera.gd
 SCN_Cup_Catalog_Test.tscn::PackedScene::6897344363492445112::1796294916::0::1::::<><><>0<>0<><>::uid://ppsiwpk11xsa::::res://Scenes/Test/SC_Cup_Catalog_Test.gd
 SCN_Game_Mode_Test.tscn::PackedScene::3105720441738951139::1796300745::0::1::::<><><>0<>0<><>::uid://6l7bkvmvqffu::::res://Scenes/Test/SC_Game_Mode_Test.gd
 SCN_Game_Session_Test.tscn::PackedScene::757662675055487320::1796300353::0::1::::<><><>0<>0<><>::uid://g2lnvpjf08i8::::res://Scenes/Test/SC_Game_Session_Test.gd
 SCN_garage_test.tscn::PackedScene::3117770835007449387::1796286713::0::1::::<><><>0<>0<><>::uid://ocwshhod6lbr::::res://Scenes/Test/SC_Garage.gd<>uid://d35uv22gbifb5::::res://PF_VehiculeRoot.tscn<>uid://d4ae7dt5fhpop::::res://Scripts/Data/Chassis/Catalog/DT_ChassisCatalog.tres<>uid://btwim27aqtdih::::res://Scripts/Data/Wheels/Catalog/DT_WheelCatalog.tres<>uid://432qvs8tcl2r::::res://Scenes/Test/SC_Vehicle_Preview.gd
 SCN_Kart_Test.tscn::PackedScene::5932556979285967546::1796301320::0::1::::<><><>0<>0<><>::uid://g7dd6bsp6bjf::::res://Scenes/Test/PF_Kart.tscn<>uid://dbcjlbrsyd7vy::::res://Scripts/Race/SC_Race_Manager.gd<>uid://dh8e63igl0foe::::res://Scripts/Race/SC_Race_Checkpoint.gd<>uid://b6m35grnks6lo::::res://Scenes/Test/SC_Race_Hud.gd<>uid://kaui34ql8yym::::res://Scenes/Test/SC_Time_Trial_Bridge.gd
+SCN_Race_Result_Test.tscn::PackedScene::251991269059582509::1796305027::0::1::::<><><>0<>0<><>::uid://vq7p63468l71::::res://Scenes/Test/SC_Race_Result_Test.gd
 SCN_Race_Rules_Test.tscn::PackedScene::2238251884145384096::1796299340::0::1::::<><><>0<>0<><>::uid://bsvu71i4vbrsq::::res://Scenes/Test/SC_Race_Rules_Test.gd
 SCN_Track_Catalog_Test.tscn::PackedScene::2016400914330567051::1796295340::0::1::::<><><>0<>0<><>::uid://ckq4yf7ql75by::::res://Scenes/Test/SC_Track_Catalog_Test.gd
 SC_Camera_Rig.gd::GDScript::1025573475286907037::1796218561::0::1::::<>Node3D<><>0<>0<><>::
@@ -55,6 +56,7 @@ SC_Game_Session_Test.gd::GDScript::477563490008043821::1796299837::0::1::::<>Nod
 SC_Garage.gd::GDScript::988140863690141319::1796245894::0::1::::<>Node3D<><>0<>0<><>::
 SC_Kart_Visuals.gd::GDScript::4504293380784151371::1796218561::0::1::::<>Node3D<><>0<>0<><>::
 SC_Race_Hud.gd::GDScript::4588801361141973648::1796218561::0::1::::<>CanvasLayer<><>0<>0<><>::
+SC_Race_Result_Test.gd::GDScript::1508967163979479454::1796304925::0::1::::<>Node<><>0<>0<><>::
 SC_Race_Rules_Test.gd::GDScript::3694444666584514224::1796295405::0::1::::<>Node<><>0<>0<><>::
 SC_Time_Trial_Bridge.gd::GDScript::703118578783016468::1796302181::0::1::::<>Node<><>0<>0<><>::
 SC_Track_Catalog_Test.gd::GDScript::5509563812468878306::1796294711::0::1::::<>Node<><>0<>0<><>::
@@ -86,9 +88,9 @@ SC_Cup_Data.gd::GDScript::8521848792074942642::1796294351::0::1::::CupData<>Reso
 ::res://Scripts/Data/Chassis/::1796218561
 ::res://Scripts/Data/Chassis/Catalog/::1796247664
 DT_ChassisCatalog.tres::Resource/ChassisCatalog::9195038718249636527::1796247664::0::1::::<><><>0<>0<><>::uid://82kc1f17ev2x::::res://Vehicles/Chassis/SC_Chassis_Data.gd<>uid://dx1j41nqpvyas::::res://Vehicles/Chassis/SC_Chassis_Catalog.gd<>uid://d0diysurgg3u1::::res://Scripts/Data/Chassis/Catalog/ChassisA/DT_KartChassis_A.tres<>uid://besy0jv0x11yt::::res://Scripts/Data/Chassis/Catalog/ChassisB/DT_KartChassis_B.tres
-::res://Scripts/Data/Chassis/Catalog/ChassisA/::1796303403
+::res://Scripts/Data/Chassis/Catalog/ChassisA/::1796304823
 DT_KartChassis_A.tres::Resource/ChassisData::8920705847385221346::1796247664::0::1::::<><><>0<>0<><>::uid://bpmoy08jbl0ls::::res://Scripts/Data/Chassis/Catalog/ChassisA/PF_KartChassis_a.tscn<>uid://82kc1f17ev2x::::res://Vehicles/Chassis/SC_Chassis_Data.gd
-PF_KartChassis_a.tscn::PackedScene::3464920132737768244::1796303403::0::1::::<><><>0<>0<><>::uid://bxgh3swtepnk::::res://Scripts/Kart/SC_Chassis_Info.gd<>uid://7c2m7gn384ul::::res://Scripts/Wheels/SC_Wheel_Mount.gd
+PF_KartChassis_a.tscn::PackedScene::3464920132737768244::1796304823::0::1::::<><><>0<>0<><>::uid://bxgh3swtepnk::::res://Scripts/Kart/SC_Chassis_Info.gd<>uid://7c2m7gn384ul::::res://Scripts/Wheels/SC_Wheel_Mount.gd
 ::res://Scripts/Data/Chassis/Catalog/ChassisB/::1796247664
 DT_KartChassis_B.tres::Resource/ChassisData::2705837216811042251::1796247664::0::1::::<><><>0<>0<><>::uid://82kc1f17ev2x::::res://Vehicles/Chassis/SC_Chassis_Data.gd<>uid://dedh3f357gv0o::::res://Scripts/Data/Chassis/Catalog/ChassisB/PF_KartChassis_b.tscn
 PF_KartChassis_b.tscn::PackedScene::7446685887349675172::1796247544::0::1::::<><><>0<>0<><>::uid://bxgh3swtepnk::::res://Scripts/Kart/SC_Chassis_Info.gd<>uid://7c2m7gn384ul::::res://Scripts/Wheels/SC_Wheel_Mount.gd
@@ -114,9 +116,10 @@ SC_Game_Session.gd::GDScript::3740119357931746282::1796299340::0::1::::<>Node<><
 SC_Pause_Manager.gd::GDScript::6756897399401908015::1796254446::0::1::::<>Node<><>0<>0<><>::
 SC_scene_Manager.gd::GDScript::6095871347591329699::1796255133::0::1::::<>Node<><>0<>0<><>::
 SC_Time_Trial_Session.gd::GDScript::7386920892470232986::1796300658::0::1::::<>Node<><>0<>0<><>::
-::res://Scripts/Race/::1796295085
+::res://Scripts/Race/::1796304823
 SC_Race_Checkpoint.gd::GDScript::7719008133312160556::1796218561::0::1::::RaceCheckpoint<>Area3D<><>0<>0<><>::
 SC_Race_Manager.gd::GDScript::7234145826528397690::1796218561::0::1::::<>Node<><>0<>0<><>::
+SC_Race_Result.gd::GDScript::3074492833828670843::1796304823::0::1::::RaceResult<>RefCounted<><>0<>0<><>::
 SC_Race_Rules.gd::GDScript::4765042352975288371::1796295085::0::1::::RaceRules<>Resource<><>0<>0<><>::
 ::res://Scripts/Tracks/::1796294711
 SC_Track_Catalog.gd::GDScript::1184140229092240978::1796294711::0::1::::TrackCatalog<>Resource<><>0<>0<><>::
