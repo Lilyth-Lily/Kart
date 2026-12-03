@@ -20,6 +20,7 @@ config/icon="res://icon.svg"
 CurrentVehicleBuild="*uid://bap45uftwu8k3"
 SceneManager="*uid://cs35d0ygh35tv"
 PauseManager="*uid://c3jdd3ukaaaot"
+GameSession="*uid://btj0hpu1s7tyo"
 
 [display]
 
