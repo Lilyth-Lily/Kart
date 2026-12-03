@@ -1,2 +1,4 @@
 res://Scenes/Test/Automated/Race/SCN_Race_Result_Test.tscn
-res://Scripts/Managers/SC_scene_Manager.gd
+res://Scripts/Persistence/SC_Player_Records.gd
+res://Scenes/Test/Automated/Persistence/SCN_Player_Records_Test.tscn.tscn
+res://Scenes/Test/Automated/Persistence/SC_Player_Records_Test.gd

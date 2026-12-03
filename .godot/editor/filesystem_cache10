@@ -1,5 +1,5 @@
 78098b89c88a74ebe8c20117b8754620
-::res://::1796307293
+::res://::1796307849
 icon.svg::CompressedTexture2D::6600670022204320083::1796218561::1796218561::1::::<><><>0<>0<>30b6cbff04c3ae81edcdb17d7c63ce49<>res://.godot/imported/icon.svg-218a8f2b3041327d8a5756f3a245f83b.ctex::
 PF_kart_concept_2.tscn::PackedScene::4041738687321425758::1796218561::0::1::::<><><>0<>0<><>::uid://dn0h6gooph1jb::::res://Assets/Models/Kart_concept 2.glb
 PF_VehiculeRoot.tscn::PackedScene::9187734307207777572::1796218561::0::1::::<><><>0<>0<><>::uid://c0uigp7qe47w6::::res://Vehicles/Core/SC_Vehicle_Assembler.gd<>uid://d4ae7dt5fhpop::::res://Scripts/Data/Chassis/Catalog/DT_ChassisCatalog.tres<>uid://btwim27aqtdih::::res://Scripts/Data/Wheels/Catalog/DT_WheelCatalog.tres
@@ -53,8 +53,8 @@ SC_Game_Session_Test.gd::GDScript::477563490008043821::1796306625::0::1::::<>Nod
 SCN_Game_Mode_Test.tscn::PackedScene::3105720441738951139::1796307129::0::1::::<><><>0<>0<><>::uid://6l7bkvmvqffu::::res://Scenes/Test/SC_Game_Mode_Test.gd
 SC_Game_Mode_Test.gd::GDScript::2200507595884410338::1796306625::0::1::::<>Node<><>0<>0<><>::
 ::res://Scenes/Test/Automated/Persistence/::1796307173
-::res://Scenes/Test/Automated/Race/::1796307278
-SCN_Race_Result_Test.tscn::PackedScene::251991269059582509::1796307278::0::1::::<><><>0<>0<><>::uid://vq7p63468l71::::res://Scenes/Test/Automated/Race/SC_Race_Result_Test.gd
+::res://Scenes/Test/Automated/Race/::1796307718
+SCN_Race_Result_Test.tscn::PackedScene::251991269059582509::1796307718::0::1::::<><><>0<>0<><>::uid://vq7p63468l71::::res://Scenes/Test/Automated/Race/SC_Race_Result_Test.gd
 SCN_Race_Rules_Test.tscn::PackedScene::2238251884145384096::1796307154::0::1::::<><><>0<>0<><>::uid://bsvu71i4vbrsq::::res://Scenes/Test/Automated/Race/SC_Race_Rules_Test.gd
 SC_Race_Result_Test.gd::GDScript::1508967163979479454::1796306632::0::1::::<>Node<><>0<>0<><>::
 SC_Race_Rules_Test.gd::GDScript::3694444666584514224::1796306625::0::1::::<>Node<><>0<>0<><>::
@@ -120,10 +120,10 @@ SC_Chassis_Info.gd::GDScript::118047833980768528::1796218561::0::1::::ChassisInf
 SC_kart_Controller.gd::GDScript::8376379585943432248::1796218561::0::1::::<>CharacterBody3D<><>0<>0<><>::
 SC_Kart_ControllerBackupV1.gd::GDScript::734709372045084343::1796218561::0::1::::<>CharacterBody3D<><>0<>0<><>::
 SC_VehicleTypes.gd::GDScript::3700701861565504338::1796218561::0::1::::VehicleTypes<>RefCounted<><>0<>0<><>::
-::res://Scripts/Managers/::1796306632
+::res://Scripts/Managers/::1796307643
 SC_Game_Session.gd::GDScript::3740119357931746282::1796306625::0::1::::<>Node<><>0<>0<><>::
 SC_Pause_Manager.gd::GDScript::6756897399401908015::1796306625::0::1::::<>Node<><>0<>0<><>::
-SC_scene_Manager.gd::GDScript::6095871347591329699::1796306625::0::1::::<>Node<><>0<>0<><>::
+SC_scene_Manager.gd::GDScript::6095871347591329699::1796307643::0::1::::<>Node<><>0<>0<><>::
 SC_Time_Trial_Session.gd::GDScript::7386920892470232986::1796306632::0::1::::<>Node<><>0<>0<><>::
 ::res://Scripts/Race/::1796306632
 SC_Race_Checkpoint.gd::GDScript::7719008133312160556::1796218561::0::1::::RaceCheckpoint<>Area3D<><>0<>0<><>::
