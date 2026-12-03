@@ -23,7 +23,7 @@ extends Control
 
 
 # ============================================================
-# INITIALIZATION
+# READY
 # ============================================================
 
 func _ready() -> void:
@@ -36,18 +36,18 @@ func _ready() -> void:
 
 	setup_focus()
 
-	grand_prix_button.grab_focus.call_deferred()
+	time_trial_button.grab_focus.call_deferred()
 
 
 # ============================================================
-# GAME MODE AVAILABILITY
+# AVAILABLE MODES
 # ============================================================
 
 func setup_available_modes() -> void:
 
-	grand_prix_button.disabled = false
+	grand_prix_button.disabled = true
 
-	time_trial_button.disabled = true
+	time_trial_button.disabled = false
 
 	versus_button.disabled = true
 
@@ -57,13 +57,13 @@ func setup_available_modes() -> void:
 
 
 # ============================================================
-# SIGNALS
+# CONNECTIONS
 # ============================================================
 
 func connect_buttons() -> void:
 
-	grand_prix_button.pressed.connect(
-		_on_grand_prix_pressed
+	time_trial_button.pressed.connect(
+		_on_time_trial_pressed
 	)
 
 	back_button.pressed.connect(
@@ -72,12 +72,12 @@ func connect_buttons() -> void:
 
 
 # ============================================================
-# FOCUS NAVIGATION
+# FOCUS
 # ============================================================
 
 func setup_focus() -> void:
 
-	var all_buttons: Array[Button] = [
+	var buttons: Array[Button] = [
 		grand_prix_button,
 		time_trial_button,
 		versus_button,
@@ -87,28 +87,34 @@ func setup_focus() -> void:
 
 	var available_buttons: Array[Button] = []
 
-	for button in all_buttons:
+	for button in buttons:
 
 		if button.disabled:
 
 			button.focus_mode = Control.FOCUS_NONE
 
-		else:
+			continue
 
-			button.focus_mode = Control.FOCUS_ALL
+		button.focus_mode = Control.FOCUS_ALL
 
-			available_buttons.append(button)
+		available_buttons.append(button)
 
 	for i in range(available_buttons.size()):
 
 		var current: Button = available_buttons[i]
 
 		var previous: Button = available_buttons[
-			posmod(i - 1, available_buttons.size())
+			posmod(
+				i - 1,
+				available_buttons.size()
+			)
 		]
 
 		var next: Button = available_buttons[
-			posmod(i + 1, available_buttons.size())
+			posmod(
+				i + 1,
+				available_buttons.size()
+			)
 		]
 
 		current.focus_neighbor_top = \
@@ -129,23 +135,31 @@ func setup_focus() -> void:
 
 
 # ============================================================
-# BUTTON CALLBACKS
+# TIME TRIAL
 # ============================================================
 
-func _on_grand_prix_pressed() -> void:
+func _on_time_trial_pressed() -> void:
 
-	# Temporary until Grand Prix setup is implemented.
-	SceneManager.go_to_race()
+	var success: bool = \
+		TimeTrialSession.start_session(
+			"track_test_01"
+		)
 
+	if not success:
+
+		push_error(
+			"PlayMenu: Time Trial could not start."
+		)
+
+
+# ============================================================
+# NAVIGATION
+# ============================================================
 
 func _on_back_pressed() -> void:
 
 	SceneManager.go_to_main_menu()
 
-
-# ============================================================
-# INPUT
-# ============================================================
 
 func _unhandled_input(event: InputEvent) -> void:
 

@@ -12,4 +12,3 @@ StaticBody3D
 MeshInstance3D
 HBoxContainer
 Camera3D
-Node3D

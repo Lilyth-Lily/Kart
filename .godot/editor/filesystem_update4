@@ -1,5 +1,1 @@
-res://Scenes/Test/SCN_Game_Session_Test.tscn
-res://Scripts/GameModes/SC_Game_Mode_Manager.gd
-res://Scripts/GameModes/SC_Time_Trial_Manager.gd
-res://Scenes/Test/SCN_Game_Mode_Test.tscn
-res://Scenes/Test/SC_Game_Mode_Test.gd
+res://Scripts/Data/Chassis/Catalog/ChassisA/PF_KartChassis_a.tscn
