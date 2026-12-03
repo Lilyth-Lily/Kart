@@ -1,5 +1,5 @@
 78098b89c88a74ebe8c20117b8754620
-::res://::1796302517
+::res://::1796304799
 icon.svg::CompressedTexture2D::6600670022204320083::1796218561::1796218561::1::::<><><>0<>0<>30b6cbff04c3ae81edcdb17d7c63ce49<>res://.godot/imported/icon.svg-218a8f2b3041327d8a5756f3a245f83b.ctex::
 PF_kart_concept_2.tscn::PackedScene::4041738687321425758::1796218561::0::1::::<><><>0<>0<><>::uid://dn0h6gooph1jb::::res://Assets/Models/Kart_concept 2.glb
 PF_VehiculeRoot.tscn::PackedScene::9187734307207777572::1796218561::0::1::::<><><>0<>0<><>::uid://c0uigp7qe47w6::::res://Vehicles/Core/SC_Vehicle_Assembler.gd<>uid://d4ae7dt5fhpop::::res://Scripts/Data/Chassis/Catalog/DT_ChassisCatalog.tres<>uid://btwim27aqtdih::::res://Scripts/Data/Wheels/Catalog/DT_WheelCatalog.tres
@@ -86,9 +86,9 @@ SC_Cup_Data.gd::GDScript::8521848792074942642::1796294351::0::1::::CupData<>Reso
 ::res://Scripts/Data/Chassis/::1796218561
 ::res://Scripts/Data/Chassis/Catalog/::1796247664
 DT_ChassisCatalog.tres::Resource/ChassisCatalog::9195038718249636527::1796247664::0::1::::<><><>0<>0<><>::uid://82kc1f17ev2x::::res://Vehicles/Chassis/SC_Chassis_Data.gd<>uid://dx1j41nqpvyas::::res://Vehicles/Chassis/SC_Chassis_Catalog.gd<>uid://d0diysurgg3u1::::res://Scripts/Data/Chassis/Catalog/ChassisA/DT_KartChassis_A.tres<>uid://besy0jv0x11yt::::res://Scripts/Data/Chassis/Catalog/ChassisB/DT_KartChassis_B.tres
-::res://Scripts/Data/Chassis/Catalog/ChassisA/::1796302181
+::res://Scripts/Data/Chassis/Catalog/ChassisA/::1796303403
 DT_KartChassis_A.tres::Resource/ChassisData::8920705847385221346::1796247664::0::1::::<><><>0<>0<><>::uid://bpmoy08jbl0ls::::res://Scripts/Data/Chassis/Catalog/ChassisA/PF_KartChassis_a.tscn<>uid://82kc1f17ev2x::::res://Vehicles/Chassis/SC_Chassis_Data.gd
-PF_KartChassis_a.tscn::PackedScene::3464920132737768244::1796302181::0::1::::<><><>0<>0<><>::uid://bxgh3swtepnk::::res://Scripts/Kart/SC_Chassis_Info.gd<>uid://7c2m7gn384ul::::res://Scripts/Wheels/SC_Wheel_Mount.gd
+PF_KartChassis_a.tscn::PackedScene::3464920132737768244::1796303403::0::1::::<><><>0<>0<><>::uid://bxgh3swtepnk::::res://Scripts/Kart/SC_Chassis_Info.gd<>uid://7c2m7gn384ul::::res://Scripts/Wheels/SC_Wheel_Mount.gd
 ::res://Scripts/Data/Chassis/Catalog/ChassisB/::1796247664
 DT_KartChassis_B.tres::Resource/ChassisData::2705837216811042251::1796247664::0::1::::<><><>0<>0<><>::uid://82kc1f17ev2x::::res://Vehicles/Chassis/SC_Chassis_Data.gd<>uid://dedh3f357gv0o::::res://Scripts/Data/Chassis/Catalog/ChassisB/PF_KartChassis_b.tscn
 PF_KartChassis_b.tscn::PackedScene::7446685887349675172::1796247544::0::1::::<><><>0<>0<><>::uid://bxgh3swtepnk::::res://Scripts/Kart/SC_Chassis_Info.gd<>uid://7c2m7gn384ul::::res://Scripts/Wheels/SC_Wheel_Mount.gd
