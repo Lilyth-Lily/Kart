@@ -1,10 +1,10 @@
 [gd_scene format=3 uid="uid://bkojh3bpdurst"]
 
-[ext_resource type="Script" uid="uid://ocwshhod6lbr" path="res://Scenes/Test/SC_Garage.gd" id="1_vsnup"]
+[ext_resource type="Script" uid="uid://ocwshhod6lbr" path="res://Scenes/Test/Prototypes/Garage/SC_Garage.gd" id="1_vsnup"]
 [ext_resource type="PackedScene" uid="uid://d35uv22gbifb5" path="res://PF_VehiculeRoot.tscn" id="2_g1a7t"]
 [ext_resource type="Resource" uid="uid://d4ae7dt5fhpop" path="res://Scripts/Data/Chassis/Catalog/DT_ChassisCatalog.tres" id="3_vsnup"]
 [ext_resource type="Resource" uid="uid://btwim27aqtdih" path="res://Scripts/Data/Wheels/Catalog/DT_WheelCatalog.tres" id="4_kg4hs"]
-[ext_resource type="Script" uid="uid://432qvs8tcl2r" path="res://Scenes/Test/SC_Vehicle_Preview.gd" id="5_wtanr"]
+[ext_resource type="Script" uid="uid://432qvs8tcl2r" path="res://Scenes/Test/Prototypes/Garage/SC_Vehicle_Preview.gd" id="5_wtanr"]
 
 [sub_resource type="PlaneMesh" id="PlaneMesh_u0vvk"]
 size = Vector2(6, 6)

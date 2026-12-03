@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://k2augfmvbbb1"]
 
-[ext_resource type="Script" uid="uid://g2lnvpjf08i8" path="res://Scenes/Test/SC_Game_Session_Test.gd" id="1_k4f3h"]
+[ext_resource type="Script" uid="uid://g2lnvpjf08i8" path="res://Scenes/Test/Automated/Core/SC_Game_Session_Test.gd" id="1_k4f3h"]
 
 [node name="GameSessionTest" type="Node" unique_id=1611795879]
 script = ExtResource("1_k4f3h")

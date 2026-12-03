@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://c5jeivtllhxn1"]
 
-[ext_resource type="Script" uid="uid://ppsiwpk11xsa" path="res://Scenes/Test/SC_Cup_Catalog_Test.gd" id="1_tjxg2"]
+[ext_resource type="Script" uid="uid://ppsiwpk11xsa" path="res://Scenes/Test/Automated/Catalogs/SC_Cup_Catalog_Test.gd" id="1_tjxg2"]
 
 [node name="CupCatalogTest" type="Node" unique_id=1208803809]
 script = ExtResource("1_tjxg2")

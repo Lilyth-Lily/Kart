@@ -19,10 +19,10 @@ const OPTIONS: String = \
 	"res://Scenes/UI/Options/SCN_Options.tscn"
 
 const GARAGE: String = \
-	"res://Scenes/Test/SCN_garage_test.tscn"
+	"res://Scenes/Test/Prototypes/Garage/SCN_garage_test.tscn"
 
 const RACE: String = \
-	"res://Scenes/Test/SCN_Kart_Test.tscn"
+	"res://Scenes/Test/Prototypes/Race/SCN_Kart_Test.tscn"
 
 
 # ============================================================

@@ -1,7 +1,7 @@
 [gd_resource type="Resource" script_class="TrackData" format=3 uid="uid://bdv131n25q1nu"]
 
 [ext_resource type="Script" uid="uid://dougshwojcvbi" path="res://Scripts/Tracks/SC_Track_Data.gd" id="1_qjhwg"]
-[ext_resource type="PackedScene" uid="uid://cqr1l11mhtd2q" path="res://Scenes/Test/SCN_Kart_Test.tscn" id="2_5vd2b"]
+[ext_resource type="PackedScene" uid="uid://cqr1l11mhtd2q" path="res://Scenes/Test/Prototypes/Race/SCN_Kart_Test.tscn" id="2_5vd2b"]
 
 [resource]
 script = ExtResource("1_qjhwg")

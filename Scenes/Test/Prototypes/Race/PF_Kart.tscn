@@ -1,7 +1,7 @@
 [gd_scene format=4 uid="uid://g7dd6bsp6bjf"]
 
 [ext_resource type="Script" uid="uid://drlt0owpn6mr5" path="res://Scripts/Kart/SC_kart_Controller.gd" id="1_pqfk0"]
-[ext_resource type="Script" uid="uid://b5f6b3klglw4b" path="res://Scenes/Test/SC_Kart_Visuals.gd" id="2_bjacv"]
+[ext_resource type="Script" uid="uid://b5f6b3klglw4b" path="res://Scenes/Test/Prototypes/Race/SC_Kart_Visuals.gd" id="2_bjacv"]
 [ext_resource type="Script" uid="uid://cg3coea5e03fu" path="res://Scripts/Camera/SC_Kart_Camera.gd" id="3_n17qe"]
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_p1tj8"]

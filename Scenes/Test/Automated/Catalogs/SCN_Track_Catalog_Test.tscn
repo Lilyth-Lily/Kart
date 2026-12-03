@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://3y03fx02m6p8"]
 
-[ext_resource type="Script" uid="uid://ckq4yf7ql75by" path="res://Scenes/Test/SC_Track_Catalog_Test.gd" id="1_5oscn"]
+[ext_resource type="Script" uid="uid://ckq4yf7ql75by" path="res://Scenes/Test/Automated/Catalogs/SC_Track_Catalog_Test.gd" id="1_5oscn"]
 
 [node name="TrackCatalogTest" type="Node" unique_id=1519212588]
 script = ExtResource("1_5oscn")

@@ -1,10 +1,10 @@
 [gd_scene format=4 uid="uid://cqr1l11mhtd2q"]
 
-[ext_resource type="PackedScene" uid="uid://g7dd6bsp6bjf" path="res://Scenes/Test/PF_Kart.tscn" id="1_aq3mw"]
+[ext_resource type="PackedScene" uid="uid://g7dd6bsp6bjf" path="res://Scenes/Test/Prototypes/Race/PF_Kart.tscn" id="1_aq3mw"]
 [ext_resource type="Script" uid="uid://dbcjlbrsyd7vy" path="res://Scripts/Race/SC_Race_Manager.gd" id="2_cdkoc"]
 [ext_resource type="Script" uid="uid://dh8e63igl0foe" path="res://Scripts/Race/SC_Race_Checkpoint.gd" id="3_ip2w5"]
-[ext_resource type="Script" uid="uid://b6m35grnks6lo" path="res://Scenes/Test/SC_Race_Hud.gd" id="4_f3x34"]
-[ext_resource type="Script" uid="uid://kaui34ql8yym" path="res://Scenes/Test/SC_Time_Trial_Bridge.gd" id="5_cdkoc"]
+[ext_resource type="Script" uid="uid://b6m35grnks6lo" path="res://Scenes/Test/Prototypes/Race/SC_Race_Hud.gd" id="4_f3x34"]
+[ext_resource type="Script" uid="uid://kaui34ql8yym" path="res://Scenes/Test/Prototypes/Race/SC_Time_Trial_Bridge.gd" id="5_cdkoc"]
 
 [sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_cp7s5"]
 

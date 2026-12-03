@@ -1,4 +1,2 @@
-res://Scenes/Test/SCN_Race_Result_Test.tscn
-res://Scripts/GameModes/SC_Time_Trial_Manager.gd
-res://Scripts/Managers/SC_Time_Trial_Session.gd
-res://Scenes/Test/SC_Time_Trial_Bridge.gd
+res://Scenes/Test/Automated/Race/SCN_Race_Result_Test.tscn
+res://Scripts/Managers/SC_scene_Manager.gd

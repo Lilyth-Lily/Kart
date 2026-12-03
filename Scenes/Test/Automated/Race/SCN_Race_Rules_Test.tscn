@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://65hxf3ou8m8g"]
 
-[ext_resource type="Script" uid="uid://bsvu71i4vbrsq" path="res://Scenes/Test/SC_Race_Rules_Test.gd" id="1_gk1br"]
+[ext_resource type="Script" uid="uid://bsvu71i4vbrsq" path="res://Scenes/Test/Automated/Race/SC_Race_Rules_Test.gd" id="1_gk1br"]
 
 [node name="RaceRulesTest" type="Node" unique_id=361032858]
 script = ExtResource("1_gk1br")
