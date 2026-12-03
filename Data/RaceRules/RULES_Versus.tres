@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="RaceRules" format=3 uid="uid://dgoit5ogqj2y7"]
+
+[ext_resource type="Script" uid="uid://b85hs0neni3dn" path="res://Scripts/Race/SC_Race_Rules.gd" id="1_gal77"]
+
+[resource]
+script = ExtResource("1_gal77")
+rules_id = "versus"
+display_name = "VS Race"
+game_mode = 2
+racer_count = 12
+allow_ai = true
+allow_local_multiplayer = true
+allow_online_multiplayer = true
+enable_items = true
+enable_ranking = true
+metadata/_custom_type_script = "uid://b85hs0neni3dn"

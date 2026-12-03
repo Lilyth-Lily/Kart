@@ -54,10 +54,7 @@ func get_available_tracks() -> Array[TrackData]:
 
 	var result: Array[TrackData] = []
 
-	for track in tracks:
-
-		if track == null:
-			continue
+	for track in get_all_tracks():
 
 		if not track.is_valid():
 			continue
@@ -66,21 +63,6 @@ func get_available_tracks() -> Array[TrackData]:
 			continue
 
 		result.append(track)
-
-	return result
-
-
-func get_compatible_tracks(
-	racer_count: int
-) -> Array[TrackData]:
-
-	var result: Array[TrackData] = []
-
-	for track in get_available_tracks():
-
-		if track.supports_racer_count(racer_count):
-
-			result.append(track)
 
 	return result
 

@@ -39,9 +39,6 @@ var track_version: int = 1
 @export_range(1, 99, 1)
 var default_laps: int = 3
 
-@export_range(1, 32, 1)
-var max_racers: int = 12
-
 @export_range(1, 5, 1)
 var difficulty: int = 1
 
@@ -76,20 +73,12 @@ func is_valid() -> bool:
 	if default_laps < 1:
 		return false
 
-	if max_racers < 1:
-		return false
-
 	return true
 
 
 # ============================================================
-# COMPATIBILITY
+# RECORDS
 # ============================================================
-
-func supports_racer_count(racer_count: int) -> bool:
-
-	return racer_count >= 1 and racer_count <= max_racers
-
 
 func get_record_key() -> String:
 

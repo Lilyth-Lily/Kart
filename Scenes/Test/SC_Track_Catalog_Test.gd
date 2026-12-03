@@ -9,7 +9,6 @@ const TRACK_CATALOG: TrackCatalog = preload(
 
 func _ready() -> void:
 
-	print("")
 	print("========== TRACK CATALOG TEST ==========")
 
 	var errors: PackedStringArray = \
@@ -43,19 +42,11 @@ func _ready() -> void:
 	print("Track ID: ", track.track_id)
 	print("Track name: ", track.display_name)
 	print("Track version: ", track.track_version)
-	print("Track scene: ", track.track_scene.resource_path)
-	print("Default laps: ", track.default_laps)
-	print("Max racers: ", track.max_racers)
 	print("Record key: ", track.get_record_key())
 
 	print(
-		"Compatible with 1 racer: ",
-		TRACK_CATALOG.get_compatible_tracks(1).size()
-	)
-
-	print(
-		"Compatible with 12 racers: ",
-		TRACK_CATALOG.get_compatible_tracks(12).size()
+		"Standard maximum racers: ",
+		GameConstants.MAX_RACERS
 	)
 
 	print(
@@ -64,4 +55,3 @@ func _ready() -> void:
 	)
 
 	print("========================================")
-	print("")

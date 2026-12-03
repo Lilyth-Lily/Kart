@@ -1,5 +1,5 @@
 78098b89c88a74ebe8c20117b8754620
-::res://::1796286935
+::res://::1796294279
 icon.svg::CompressedTexture2D::6600670022204320083::1796218561::1796218561::1::::<><><>0<>0<>30b6cbff04c3ae81edcdb17d7c63ce49<>res://.godot/imported/icon.svg-218a8f2b3041327d8a5756f3a245f83b.ctex::
 PF_kart_concept_2.tscn::PackedScene::4041738687321425758::1796218561::0::1::::<><><>0<>0<><>::uid://dn0h6gooph1jb::::res://Assets/Models/Kart_concept 2.glb
 PF_VehiculeRoot.tscn::PackedScene::9187734307207777572::1796218561::0::1::::<><><>0<>0<><>::uid://c0uigp7qe47w6::::res://Vehicles/Core/SC_Vehicle_Assembler.gd<>uid://d4ae7dt5fhpop::::res://Scripts/Data/Chassis/Catalog/DT_ChassisCatalog.tres<>uid://btwim27aqtdih::::res://Scripts/Data/Wheels/Catalog/DT_WheelCatalog.tres
@@ -20,26 +20,28 @@ track_concept.tscn::PackedScene::2717726204173776568::1796218561::0::1::::<><><>
 node_3d.tscn::PackedScene::5723019159492195684::1796218561::0::1::::<><><>0<>0<><>::uid://qaut8r584juh::::res://Assets/Models/Track ConceptViaMapsA.glb
 track_concept_via_maps_a.tscn::PackedScene::683613582162369573::1796218561::0::1::::<><><>0<>0<><>::uid://qaut8r584juh::::res://Assets/Models/Track ConceptViaMapsA.glb
 ::res://Assets/VFX/::1790377961
-::res://Data/::1796286442
+::res://Data/::1796287087
 ::res://Data/Chassis/::1790378212
 ::res://Data/Engines/::1790378218
-::res://Data/Track/::1796287054
-::res://Data/Track/TRK/::1796287054
+::res://Data/Tracks/::1796287087
+CAT_Tracks.tres::Resource/TrackCatalog::8064688819388728518::1796287087::0::1::::<><><>0<>0<><>::uid://q4uu70ue5mja::::res://Scripts/Tracks/SC_Track_Catalog.gd<>uid://dougshwojcvbi::::res://Scripts/Tracks/SC_Track_Data.gd<>uid://bdv131n25q1nu::::res://Data/Tracks/TRK/TRK_Test_1.tres
+::res://Data/Tracks/TRK/::1796287054
+TRK_Test_1.tres::Resource/TrackData::2641969178440785718::1796287054::0::1::::<><><>0<>0<><>::uid://dougshwojcvbi::::res://Scripts/Tracks/SC_Track_Data.gd<>uid://cqr1l11mhtd2q::::res://Scenes/Test/SCN_Kart_Test.tscn
 ::res://Data/Tuning/::1790378232
 ::res://Data/Wheels/::1790378224
 ::res://Scenes/::1796218561
 ::res://Scenes/Characters/::1790378185
 ::res://Scenes/Kart/::1790377977
-::res://Scenes/Test/::1796287070
+::res://Scenes/Test/::1796294351
 PF_Kart.tscn::PackedScene::487382288925882659::1796286763::0::1::::<><><>0<>0<><>::uid://drlt0owpn6mr5::::res://Scripts/Kart/SC_kart_Controller.gd<>uid://b5f6b3klglw4b::::res://Scenes/Test/SC_Kart_Visuals.gd<>uid://cg3coea5e03fu::::res://Scripts/Camera/SC_Kart_Camera.gd
-SC_Track_Catalog_Test.gd::GDScript::5509563812468878306::1796287073::0::1::::<>Node<><>0<>0<><>::
-SCN_Track_Catalog_Test.tscn::PackedScene::2016400914330567051::1796287073::0::1::::<><><>0<>0<><>::
 SCN_garage_test.tscn::PackedScene::3117770835007449387::1796286713::0::1::::<><><>0<>0<><>::uid://ocwshhod6lbr::::res://Scenes/Test/SC_Garage.gd<>uid://d35uv22gbifb5::::res://PF_VehiculeRoot.tscn<>uid://d4ae7dt5fhpop::::res://Scripts/Data/Chassis/Catalog/DT_ChassisCatalog.tres<>uid://btwim27aqtdih::::res://Scripts/Data/Wheels/Catalog/DT_WheelCatalog.tres<>uid://432qvs8tcl2r::::res://Scenes/Test/SC_Vehicle_Preview.gd
 SCN_Kart_Test.tscn::PackedScene::5932556979285967546::1796219682::0::1::::<><><>0<>0<><>::uid://g7dd6bsp6bjf::::res://Scenes/Test/PF_Kart.tscn<>uid://dbcjlbrsyd7vy::::res://Scripts/Race/SC_Race_Manager.gd<>uid://dh8e63igl0foe::::res://Scripts/Race/SC_Race_Checkpoint.gd<>uid://b6m35grnks6lo::::res://Scenes/Test/SC_Race_Hud.gd
+SCN_Track_Catalog_Test.tscn::PackedScene::2016400914330567051::1796294351::0::1::::<><><>0<>0<><>::uid://ckq4yf7ql75by::::res://Scenes/Test/SC_Track_Catalog_Test.gd
 SC_Camera_Rig.gd::GDScript::1025573475286907037::1796218561::0::1::::<>Node3D<><>0<>0<><>::
 SC_Garage.gd::GDScript::988140863690141319::1796245894::0::1::::<>Node3D<><>0<>0<><>::
 SC_Kart_Visuals.gd::GDScript::4504293380784151371::1796218561::0::1::::<>Node3D<><>0<>0<><>::
 SC_Race_Hud.gd::GDScript::4588801361141973648::1796218561::0::1::::<>CanvasLayer<><>0<>0<><>::
+SC_Track_Catalog_Test.gd::GDScript::5509563812468878306::1796287091::0::1::::<>Node<><>0<>0<><>::
 SC_Vehicle_Preview.gd::GDScript::2094948106445469875::1796218561::0::1::::<>Node3D<><>0<>0<><>::
 ::res://Scenes/Tracks/::1790377988
 ::res://Scenes/UI/::1796254559
@@ -55,9 +57,13 @@ SC_Play_Menu.gd::GDScript::2308515406294235855::1796255182::0::1::::<>Control<><
 ::res://Scenes/UI/TitleScreen/::1796251665
 SCN_Title_Screen.tscn::PackedScene::8760787820994413376::1796251665::0::1::::<><><>0<>0<><>::uid://hqkydi6cp4nx::::res://Scenes/UI/TitleScreen/SC_Title_Screen.gd
 SC_Title_Screen.gd::GDScript::525002149852845373::1796250326::0::1::::<>Control<><>0<>0<><>::
-::res://Scripts/::1796286364
+::res://Scripts/::1796294320
 ::res://Scripts/Camera/::1796218561
 SC_Kart_Camera.gd::GDScript::5251923652891095414::1796218561::0::1::::<>Node3D<><>0<>0<><>::
+::res://Scripts/Core/::1796289603
+SC_Game_Constants.gd::GDScript::2815982947476171879::1796289603::0::1::::GameConstants<>RefCounted<><>0<>0<><>::
+::res://Scripts/Cups/::1796294351
+SC_Cup_Data.gd::GDScript::8521848792074942642::1796294351::0::1::::CupData<>Resource<><>0<>0<><>::
 ::res://Scripts/Data/::1796218561
 ::res://Scripts/Data/Chassis/::1796218561
 ::res://Scripts/Data/Chassis/Catalog/::1796247664
@@ -88,9 +94,9 @@ SC_scene_Manager.gd::GDScript::6095871347591329699::1796255133::0::1::::<>Node<>
 ::res://Scripts/Race/::1796218561
 SC_Race_Checkpoint.gd::GDScript::7719008133312160556::1796218561::0::1::::RaceCheckpoint<>Area3D<><>0<>0<><>::
 SC_Race_Manager.gd::GDScript::7234145826528397690::1796218561::0::1::::<>Node<><>0<>0<><>::
-::res://Scripts/Tracks/::1796286419
-SC_Track_Catalog.gd::GDScript::1184140229092240978::1796286419::0::1::::TrackCatalog<>Resource<><>0<>0<><>::
-SC_Track_Data.gd::GDScript::8183590265637213022::1796286396::0::1::::TrackData<>Resource<><>0<>0<><>::
+::res://Scripts/Tracks/::1796294299
+SC_Track_Catalog.gd::GDScript::1184140229092240978::1796294299::0::1::::TrackCatalog<>Resource<><>0<>0<><>::
+SC_Track_Data.gd::GDScript::8183590265637213022::1796289693::0::1::::TrackData<>Resource<><>0<>0<><>::
 ::res://Scripts/Wheels/::1796218561
 SC_Wheel_Mount.gd::GDScript::2251834230902149391::1796218561::0::1::::WheelMount<>Marker3D<><>0<>0<><>::
 ::res://Vehicles/::1796218561

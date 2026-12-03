@@ -1,0 +1,12 @@
+[gd_resource type="Resource" script_class="CupCatalog" format=3 uid="uid://koxyh1ua7ikv"]
+
+[ext_resource type="Script" uid="uid://dtobus4e75hsc" path="res://Scripts/Cups/SC_Cup_Data.gd" id="1_idhnq"]
+[ext_resource type="Script" uid="uid://cth8wb4ms6xkf" path="res://Scripts/Cups/SC_Cup_Catalog.gd" id="2_60rha"]
+[ext_resource type="Resource" uid="uid://cepfdunq40ex4" path="res://Data/Cups/CUP_Test_01.tres" id="2_bnhg0"]
+[ext_resource type="Resource" uid="uid://dm5uinb7q0sla" path="res://Data/Tracks/CAT_Tracks.tres" id="4_bnhg0"]
+
+[resource]
+script = ExtResource("2_60rha")
+track_catalog = ExtResource("4_bnhg0")
+cups = Array[ExtResource("1_idhnq")]([ExtResource("2_bnhg0")])
+metadata/_custom_type_script = "uid://cth8wb4ms6xkf"

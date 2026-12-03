@@ -1,0 +1,11 @@
+[gd_resource type="Resource" script_class="CupData" format=3 uid="uid://cepfdunq40ex4"]
+
+[ext_resource type="Script" uid="uid://dtobus4e75hsc" path="res://Scripts/Cups/SC_Cup_Data.gd" id="1_5l4w1"]
+
+[resource]
+script = ExtResource("1_5l4w1")
+cup_id = "cup_test_01"
+display_name = "Prototype Cup"
+description = "Development Cup"
+track_ids = Array[String](["track_test_01"])
+metadata/_custom_type_script = "uid://dtobus4e75hsc"

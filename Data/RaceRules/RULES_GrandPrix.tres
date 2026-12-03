@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="RaceRules" format=3 uid="uid://dach5xfpe6afg"]
+
+[ext_resource type="Script" uid="uid://b85hs0neni3dn" path="res://Scripts/Race/SC_Race_Rules.gd" id="1_jfo8y"]
+
+[resource]
+script = ExtResource("1_jfo8y")
+rules_id = "grand_prix"
+display_name = "Grand Prix"
+game_mode = 1
+racer_count = 12
+allow_ai = true
+allow_local_multiplayer = true
+allow_online_multiplayer = true
+race_count = 4
+enable_items = true
+enable_ranking = true
+enable_championship_points = true
+metadata/_custom_type_script = "uid://b85hs0neni3dn"

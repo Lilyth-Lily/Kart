@@ -1,0 +1,12 @@
+[gd_resource type="Resource" script_class="RaceRules" format=3 uid="uid://dmgntkymv8hjh"]
+
+[ext_resource type="Script" uid="uid://b85hs0neni3dn" path="res://Scripts/Race/SC_Race_Rules.gd" id="1_wm7sp"]
+
+[resource]
+script = ExtResource("1_wm7sp")
+rules_id = "time_trial"
+display_name = "Time Trial"
+allow_restart = true
+enable_personal_records = true
+enable_ghosts = true
+metadata/_custom_type_script = "uid://b85hs0neni3dn"
