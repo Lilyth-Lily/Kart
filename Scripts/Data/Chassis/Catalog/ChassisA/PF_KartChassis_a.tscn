@@ -147,6 +147,7 @@ shape = SubResource("BoxShape3D_nqgr4")
 
 [node name="Body" type="MeshInstance3D" parent="Body" unique_id=91380504]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.16000001, 0)
+gi_mode = 2
 mesh = SubResource("ArrayMesh_ngkog")
 
 [node name="Mounts" type="Node3D" parent="Body" unique_id=1447807733]

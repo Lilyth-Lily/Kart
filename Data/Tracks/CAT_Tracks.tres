@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="TrackCatalog" format=3 uid="uid://dm5uinb7q0sla"]
+
+[ext_resource type="Script" uid="uid://q4uu70ue5mja" path="res://Scripts/Tracks/SC_Track_Catalog.gd" id="1_dx3t0"]
+[ext_resource type="Script" uid="uid://dougshwojcvbi" path="res://Scripts/Tracks/SC_Track_Data.gd" id="2_4dsfl"]
+[ext_resource type="Resource" uid="uid://bdv131n25q1nu" path="res://Data/Tracks/TRK/TRK_Test_1.tres" id="3_4dsfl"]
+
+[resource]
+script = ExtResource("1_dx3t0")
+tracks = Array[ExtResource("2_4dsfl")]([ExtResource("3_4dsfl")])
+metadata/_custom_type_script = "uid://q4uu70ue5mja"

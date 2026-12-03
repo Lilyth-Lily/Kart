@@ -293,6 +293,7 @@ mesh = SubResource("ArrayMesh_n17qe")
 
 [node name="Body" type="MeshInstance3D" parent="VisualRoot" unique_id=839734917]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.16000001, 0)
+gi_mode = 2
 mesh = SubResource("ArrayMesh_sfhls")
 
 [node name="BR_Wheels" type="MeshInstance3D" parent="VisualRoot" unique_id=1288132882]

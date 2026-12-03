@@ -1,6 +1,11 @@
-res://Scenes/UI/PauseMenu/PF_Pause_Menu.tscn
-res://Scripts/Managers/SC_Pause_Manager.gd
-res://Scenes/UI/PlayMenu/SCN_Play_Menu.tscn
-res://Scripts/Managers/SC_scene_Manager.gd
-res://Scenes/UI/MainMenu/SC_Main_Menu.gd
-res://Scenes/UI/PlayMenu/SC_Play_Menu.gd
+res://Scenes/UI/MainMenu/SCN_Main_Menu.tscn
+res://Scripts/Tracks/SC_Track_Data.gd
+res://Scripts/Tracks/SC_Track_Catalog.gd
+res://Scenes/Test/SCN_garage_test.tscn
+res://Data/Track/TRK_Test_1.tres
+res://Scripts/Data/Chassis/Catalog/ChassisA/PF_KartChassis_a.tscn
+res://Scenes/Test/PF_Kart.tscn
+res://Data/Track/TRK/TRK_Test_1.tres
+res://Data/Track/CAT_Tracks.tres
+res://Scenes/Test/SCN_Track_Catalog_Test.tscn
+res://Scenes/Test/SC_Track_Catalog_Test.gd
