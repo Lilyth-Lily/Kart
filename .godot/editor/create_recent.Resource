@@ -1,3 +1,4 @@
+Resource
 RaceRules
 CupCatalog
 CupData

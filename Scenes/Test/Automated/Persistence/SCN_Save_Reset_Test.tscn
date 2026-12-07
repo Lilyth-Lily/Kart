@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://bim7rat0a8m8a"]
+
+[ext_resource type="Script" uid="uid://cqmf12kxyrdy4" path="res://Scenes/Test/Automated/Persistence/SC_Save_Reset_Test.gd" id="1_6xop6"]
+
+[node name="SaveResetTest" type="Node" unique_id=372507233]
+script = ExtResource("1_6xop6")
