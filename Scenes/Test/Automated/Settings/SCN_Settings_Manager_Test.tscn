@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://blxi7wcjnuayy"]
+
+[ext_resource type="Script" uid="uid://rjv2gf3mur71" path="res://Scenes/Test/Automated/Settings/SC_Settings_Manager_Test.gd" id="1_raomd"]
+
+[node name="SettingsManagerTest" type="Node" unique_id=1121794031]
+script = ExtResource("1_raomd")

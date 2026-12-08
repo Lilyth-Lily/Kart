@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://fpy1nu303rwc"]
+
+[ext_resource type="Script" uid="uid://cmd7ejyatltqy" path="res://Scenes/Test/Automated/Settings/SC_Settings_Persistence_Smoke_Test.gd" id="1_kx2lv"]
+
+[node name="SettingsPersistenceSmokeTest" type="Node" unique_id=1750067953]
+script = ExtResource("1_kx2lv")

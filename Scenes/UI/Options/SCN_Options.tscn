@@ -1,0 +1,194 @@
+[gd_scene format=3 uid="uid://bmq1ygn7vtdxm"]
+
+[ext_resource type="Script" uid="uid://dw4bn03ultov4" path="res://Scenes/UI/Options/SC_Options.gd" id="1_u8w76"]
+
+[node name="Options" type="Control" unique_id=742916678]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_u8w76")
+
+[node name="Background" type="ColorRect" parent="." unique_id=1411012796]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+color = Color(0.047058824, 0.0627451, 0.1254902, 1)
+
+[node name="MarginContainer" type="MarginContainer" parent="." unique_id=1716833398]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/margin_left = 48
+theme_override_constants/margin_top = 32
+theme_override_constants/margin_right = 48
+theme_override_constants/margin_bottom = 32
+
+[node name="MainLayout" type="VBoxContainer" parent="MarginContainer" unique_id=1875180618]
+layout_mode = 2
+theme_override_constants/separation = 8
+
+[node name="Header" type="HBoxContainer" parent="MarginContainer/MainLayout" unique_id=249709158]
+layout_mode = 2
+
+[node name="TitleLabel" type="Label" parent="MarginContainer/MainLayout/Header" unique_id=26265997]
+layout_mode = 2
+theme_override_font_sizes/font_size = 36
+text = "OPTIONS"
+
+[node name="HeaderSeparator" type="HSeparator" parent="MarginContainer/MainLayout" unique_id=1033595970]
+layout_mode = 2
+
+[node name="Body" type="HBoxContainer" parent="MarginContainer/MainLayout" unique_id=1517009750]
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="CategoryPanel" type="PanelContainer" parent="MarginContainer/MainLayout/Body" unique_id=98867779]
+layout_mode = 2
+
+[node name="CategoryList" type="VBoxContainer" parent="MarginContainer/MainLayout/Body/CategoryPanel" unique_id=718438935]
+layout_mode = 2
+theme_override_constants/separation = 8
+
+[node name="DisplayButton" type="Button" parent="MarginContainer/MainLayout/Body/CategoryPanel/CategoryList" unique_id=762146234]
+custom_minimum_size = Vector2(0, 40)
+layout_mode = 2
+disabled = true
+text = "Display"
+alignment = 0
+
+[node name="GraphicsButton" type="Button" parent="MarginContainer/MainLayout/Body/CategoryPanel/CategoryList" unique_id=179779408]
+custom_minimum_size = Vector2(0, 40)
+layout_mode = 2
+disabled = true
+text = "Graphics"
+alignment = 0
+
+[node name="AudioButton" type="Button" parent="MarginContainer/MainLayout/Body/CategoryPanel/CategoryList" unique_id=366342747]
+custom_minimum_size = Vector2(0, 40)
+layout_mode = 2
+disabled = true
+text = "Audio"
+alignment = 0
+
+[node name="ControlsButton" type="Button" parent="MarginContainer/MainLayout/Body/CategoryPanel/CategoryList" unique_id=1212514384]
+custom_minimum_size = Vector2(0, 40)
+layout_mode = 2
+disabled = true
+text = "Controls"
+alignment = 0
+
+[node name="GameplayButton" type="Button" parent="MarginContainer/MainLayout/Body/CategoryPanel/CategoryList" unique_id=1171362199]
+custom_minimum_size = Vector2(0, 40)
+layout_mode = 2
+disabled = true
+text = "Gameplay"
+alignment = 0
+
+[node name="AccessibilityButton" type="Button" parent="MarginContainer/MainLayout/Body/CategoryPanel/CategoryList" unique_id=218016834]
+custom_minimum_size = Vector2(0, 40)
+layout_mode = 2
+disabled = true
+text = "Accessibility"
+alignment = 0
+
+[node name="DataManagementButton" type="Button" parent="MarginContainer/MainLayout/Body/CategoryPanel/CategoryList" unique_id=1212169473]
+custom_minimum_size = Vector2(0, 40)
+layout_mode = 2
+disabled = true
+text = "Data Management"
+alignment = 0
+
+[node name="ContentPanel" type="PanelContainer" parent="MarginContainer/MainLayout/Body" unique_id=1105349130]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="ContentLayout" type="VBoxContainer" parent="MarginContainer/MainLayout/Body/ContentPanel" unique_id=901653730]
+layout_mode = 2
+
+[node name="CategoryTitle" type="Label" parent="MarginContainer/MainLayout/Body/ContentPanel/ContentLayout" unique_id=1490802705]
+layout_mode = 2
+theme_override_font_sizes/font_size = 28
+text = "Display"
+
+[node name="ContentSeparator" type="HSeparator" parent="MarginContainer/MainLayout/Body/ContentPanel/ContentLayout" unique_id=1480158288]
+layout_mode = 2
+
+[node name="ContentScroll" type="ScrollContainer" parent="MarginContainer/MainLayout/Body/ContentPanel/ContentLayout" unique_id=1522451475]
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="SettingsContainer" type="VBoxContainer" parent="MarginContainer/MainLayout/Body/ContentPanel/ContentLayout/ContentScroll" unique_id=1264393366]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="PlaceholderLabel" type="Label" parent="MarginContainer/MainLayout/Body/ContentPanel/ContentLayout/ContentScroll/SettingsContainer" unique_id=311870641]
+layout_mode = 2
+text = "Settings coming soon"
+
+[node name="MasterVolumeLabel" type="Label" parent="MarginContainer/MainLayout/Body/ContentPanel/ContentLayout/ContentScroll/SettingsContainer" unique_id=1366051601]
+visible = false
+layout_mode = 2
+text = "Master Volume: 100%"
+
+[node name="MasterVolumeSlider" type="HSlider" parent="MarginContainer/MainLayout/Body/ContentPanel/ContentLayout/ContentScroll/SettingsContainer" unique_id=1461908826]
+visible = false
+custom_minimum_size = Vector2(0, 40)
+layout_mode = 2
+step = 5.0
+value = 100.0
+
+[node name="StatusLabel" type="Label" parent="MarginContainer/MainLayout" unique_id=385190926]
+custom_minimum_size = Vector2(0, 32)
+layout_mode = 2
+theme_override_font_sizes/font_size = 20
+text = "Ready"
+autowrap_mode = 3
+
+[node name="FooterSeparator" type="HSeparator" parent="MarginContainer/MainLayout" unique_id=437154498]
+layout_mode = 2
+
+[node name="Footer" type="HBoxContainer" parent="MarginContainer/MainLayout" unique_id=2145786133]
+layout_mode = 2
+
+[node name="BackButton" type="Button" parent="MarginContainer/MainLayout/Footer" unique_id=977975050]
+custom_minimum_size = Vector2(140, 44)
+layout_mode = 2
+text = "BACK"
+
+[node name="Spacer" type="Control" parent="MarginContainer/MainLayout/Footer" unique_id=1047811694]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="DefaultsButton" type="Button" parent="MarginContainer/MainLayout/Footer" unique_id=1512882507]
+custom_minimum_size = Vector2(160, 44)
+layout_mode = 2
+disabled = true
+text = "DEFAULTS"
+
+[node name="CancelButton" type="Button" parent="MarginContainer/MainLayout/Footer" unique_id=964868607]
+custom_minimum_size = Vector2(140, 44)
+layout_mode = 2
+disabled = true
+text = "CANCEL"
+
+[node name="ApplyButton" type="Button" parent="MarginContainer/MainLayout/Footer" unique_id=305651723]
+custom_minimum_size = Vector2(140, 44)
+layout_mode = 2
+disabled = true
+text = "APPLY"
+
+[node name="ExitConfirmation" type="ConfirmationDialog" parent="." unique_id=251484333]
+title = "Unsaved Changes"
+ok_button_text = "Discard"
+dialog_text = "	Discard unsaved changes and return to the main menu?"
+cancel_button_text = "STAY"

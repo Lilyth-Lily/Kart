@@ -1,0 +1,9 @@
+res://Scenes/UI/Options/SCN_Options.tscn
+res://Data/UI/Themes/THM_Default.tres
+res://Scenes/UI/Options/SC_Options.gd
+res://Scenes/UI/Options/SC_Settings_Binding.gd
+res://PF_VehiculeRoot.tscn
+res://Scenes/Test/Automated/Settings/SC_Settings_Binding_Test.gd
+res://Scenes/Test/Automated/Settings/SCN_Settings_Binding_Test.tscn
+res://Scenes/Test/Automated/Settings/SCN_Options_Integration_Test.tscn
+res://Scenes/Test/Automated/Settings/SC_Options_Integration_Test.gd

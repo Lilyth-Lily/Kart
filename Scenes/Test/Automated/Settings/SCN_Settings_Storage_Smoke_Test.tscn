@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://b4s8w0yk5ctq3"]
+
+[ext_resource type="Script" uid="uid://d0ki453475fhf" path="res://Scenes/Test/Automated/Settings/SC_Settings_Storage_Smoke_Test.gd" id="1_sb1w3"]
+
+[node name="SettingsStorageSmokeTest" type="Node" unique_id=191314013]
+script = ExtResource("1_sb1w3")
